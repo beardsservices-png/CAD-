@@ -6,10 +6,16 @@
 
 ## Where everything is
 
-- **CAD drawings (Draft Studio):** Examples → "<names of the examples>". Open each and
-  tap Cloud Save to keep a copy in Projects.
+- **CAD drawings (Draft Studio):** Projects → "<Last name> <job> <view>" (one entry per view, updated in place).
 - **Customer plan set (PDF):** <filename> — <sheets>. Made <date>.
 - **Earlier paperwork:** <estimates, Lowe's lists, prior phases found in Drive>.
+
+## Record (who / what / when / why)
+
+The dash cam. One dated line per event: who said or decided what, by what means (text, call, on site),
+and what we did because of it. Keep adding; don't rewrite earlier lines.
+
+- <date> <who> (<text / call / on site>): <what was said or decided> -> <what we did>
 
 ## Site as measured (<who>, <date>)
 
