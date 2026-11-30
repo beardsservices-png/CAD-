@@ -38,7 +38,7 @@ Generate drawings with `scripts/cadjson.py`:
   update replaces the drawing instead of adding a second copy.
 - Into the app's **Examples** list (sample drawings anyone can open): save `examples/<slug>-<view>.json`
   and add an entry in `src/examples.js`. Customer names are fine there; addresses, phones and emails stay
-  out (this repo is public at the moment).
+  out, since sample drawings get opened and shared.
 
 **Check it:** run Draft Studio locally with a scratch data folder and screenshot it:
 

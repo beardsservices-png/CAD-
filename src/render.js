@@ -254,7 +254,11 @@ function hatchFill(ctx, shape, pathFn, wbb, vp) {
 
 function drawText(ctx, shape, vp, stroke) {
   const p = vp.worldToScreen(shape.pts[0]);
-  const size = Math.max(9, (shape.size || 12) * vp.scale * 0.5);
+  // Notes shrink and grow with the drawing, like ink on paper (Brian, 30 Nov 2026). A minimum size here kept
+  // them big while the drawing shrank, so zoomed out they ran far past it. Below a pixel and a half there is
+  // nothing to see, so they're skipped.
+  const size = (shape.size || 12) * vp.scale * 0.5;
+  if (size < 1.5) return;
   ctx.save();
   ctx.font = `${size}px system-ui, sans-serif`;
   ctx.textAlign = "left";
