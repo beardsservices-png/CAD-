@@ -639,6 +639,12 @@ class App {
       document.getElementById("projects-modal").classList.add("hidden");
     document.getElementById("btn-save-as").onclick = () => this._cloudSaveAs();
     this._setProjectName();
+    // A link with ?open=<project id> (e.g. from a job's files in the BHS app) opens that drawing.
+    const openId = new URLSearchParams(location.search).get("open");
+    if (openId) {
+      await this._openProject(openId);
+      history.replaceState(null, "", location.pathname);
+    }
   }
 
   _setProjectName() {
