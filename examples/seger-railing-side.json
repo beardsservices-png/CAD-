@@ -129,27 +129,6 @@
       "type": "rect",
       "pts": [
         {
-          "x": 1.75,
-          "y": -24.0
-        },
-        {
-          "x": 4.25,
-          "y": -63.0
-        }
-      ],
-      "layer": "rail",
-      "step": 1,
-      "material": "metal",
-      "fill": "solid",
-      "elevation": 1,
-      "height": 2.5,
-      "label": "Post P0, 39 in"
-    },
-    {
-      "id": "s6",
-      "type": "rect",
-      "pts": [
-        {
           "x": 31.75,
           "y": -24.0
         },
@@ -167,7 +146,7 @@
       "label": "Post P1, 39 in"
     },
     {
-      "id": "s7",
+      "id": "s6",
       "type": "rect",
       "pts": [
         {
@@ -176,7 +155,7 @@
         },
         {
           "x": 52.25,
-          "y": -56.0
+          "y": -47.0
         }
       ],
       "layer": "rail",
@@ -185,10 +164,10 @@
       "fill": "solid",
       "elevation": 1,
       "height": 2.5,
-      "label": "Post P2, 48 in"
+      "label": "Post P2, 39 in"
     },
     {
-      "id": "s8",
+      "id": "s7",
       "type": "rect",
       "pts": [
         {
@@ -209,41 +188,28 @@
       "label": "Post P3, 39 in"
     },
     {
-      "id": "s9",
+      "id": "s8",
       "type": "rect",
       "pts": [
         {
-          "x": 4.25,
-          "y": -27.5
+          "x": 87.75,
+          "y": -8.0
         },
         {
-          "x": 31.75,
-          "y": -60.0
+          "x": 90.25,
+          "y": -47.0
         }
       ],
       "layer": "rail",
-      "step": 2,
+      "step": 1,
       "material": "metal",
-      "fill": "light",
+      "fill": "solid",
       "elevation": 1,
-      "height": 1,
-      "label": "Run 0: level panel, cut to about 2.5 ft"
+      "height": 2.5,
+      "label": "Post P4, 39 in"
     },
     {
-      "id": "s10",
-      "type": "text",
-      "pts": [
-        {
-          "x": 3,
-          "y": -66.0
-        }
-      ],
-      "layer": "detail",
-      "text": "P0 39\"",
-      "size": 3.5
-    },
-    {
-      "id": "s11",
+      "id": "s9",
       "type": "polygon",
       "pts": [
         {
@@ -252,11 +218,11 @@
         },
         {
           "x": 49.75,
-          "y": -50.833
+          "y": -46.0
         },
         {
           "x": 49.75,
-          "y": -19.833
+          "y": -15.0
         },
         {
           "x": 34.25,
@@ -273,7 +239,7 @@
       "label": "Run 1: stair panel (cut to fit)"
     },
     {
-      "id": "s12",
+      "id": "s10",
       "type": "rect",
       "pts": [
         {
@@ -294,22 +260,7 @@
       "label": "Run 2: level panel, cut to about 3 ft"
     },
     {
-      "id": "s13",
-      "type": "dimension",
-      "pts": [
-        {
-          "x": 3,
-          "y": 12
-        },
-        {
-          "x": 33,
-          "y": 12
-        }
-      ],
-      "layer": "dims"
-    },
-    {
-      "id": "s14",
+      "id": "s11",
       "type": "dimension",
       "pts": [
         {
@@ -324,7 +275,7 @@
       "layer": "dims"
     },
     {
-      "id": "s15",
+      "id": "s12",
       "type": "dimension",
       "pts": [
         {
@@ -339,7 +290,7 @@
       "layer": "dims"
     },
     {
-      "id": "s16",
+      "id": "s13",
       "type": "dimension",
       "pts": [
         {
@@ -354,7 +305,7 @@
       "layer": "dims"
     },
     {
-      "id": "s17",
+      "id": "s14",
       "type": "text",
       "pts": [
         {
@@ -367,20 +318,20 @@
       "size": 3.5
     },
     {
-      "id": "s18",
+      "id": "s15",
       "type": "text",
       "pts": [
         {
           "x": 51,
-          "y": -59.0
+          "y": -50.0
         }
       ],
       "layer": "detail",
-      "text": "P2 48\"",
+      "text": "P2 39\"",
       "size": 3.5
     },
     {
-      "id": "s19",
+      "id": "s16",
       "type": "text",
       "pts": [
         {
@@ -393,7 +344,7 @@
       "size": 3.5
     },
     {
-      "id": "s20",
+      "id": "s17",
       "type": "text",
       "pts": [
         {
@@ -406,7 +357,7 @@
       "size": 3.2
     },
     {
-      "id": "s21",
+      "id": "s18",
       "type": "text",
       "pts": [
         {
@@ -419,7 +370,7 @@
       "size": 3.2
     },
     {
-      "id": "s22",
+      "id": "s19",
       "type": "text",
       "pts": [
         {

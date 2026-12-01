@@ -280,27 +280,6 @@
       "pts": [
         {
           "x": 81.75,
-          "y": 1.75
-        },
-        {
-          "x": 84.25,
-          "y": 4.25
-        }
-      ],
-      "layer": "rail",
-      "step": 1,
-      "material": "metal",
-      "fill": "solid",
-      "elevation": 24.0,
-      "height": 39,
-      "label": "Post P0, 39 in, surface-mount (4 anchors)"
-    },
-    {
-      "id": "s12",
-      "type": "rect",
-      "pts": [
-        {
-          "x": 81.75,
           "y": 31.75
         },
         {
@@ -317,7 +296,7 @@
       "label": "Post P1, 39 in, surface-mount (4 anchors)"
     },
     {
-      "id": "s13",
+      "id": "s12",
       "type": "rect",
       "pts": [
         {
@@ -334,11 +313,11 @@
       "material": "metal",
       "fill": "solid",
       "elevation": 8.0,
-      "height": 48,
-      "label": "Post P2, 48 in, surface-mount (4 anchors)"
+      "height": 39,
+      "label": "Post P2, 39 in, surface-mount (4 anchors)"
     },
     {
-      "id": "s14",
+      "id": "s13",
       "type": "rect",
       "pts": [
         {
@@ -359,7 +338,7 @@
       "label": "Post P3, 39 in, surface-mount (4 anchors)"
     },
     {
-      "id": "s15",
+      "id": "s14",
       "type": "rect",
       "pts": [
         {
@@ -380,28 +359,27 @@
       "label": "Post P4, 39 in, surface-mount (4 anchors)"
     },
     {
-      "id": "s16",
-      "type": "rect",
+      "id": "s15",
+      "type": "line",
       "pts": [
         {
-          "x": 82.25,
-          "y": 4.25
+          "x": 83.0,
+          "y": 2
         },
         {
-          "x": 83.75,
+          "x": 83.0,
           "y": 31.75
         }
       ],
       "layer": "rail",
-      "step": 2,
-      "material": "metal",
-      "fill": "solid",
-      "elevation": 58.0,
-      "height": 2,
-      "label": "Run 0: level panel on the upper landing, cut to about 2.5 ft"
+      "existing": true,
+      "dash": "dashed",
+      "height": 0,
+      "label": "Existing angled rail from the house, reused (Brian fits it)",
+      "locked": true
     },
     {
-      "id": "s17",
+      "id": "s16",
       "type": "line",
       "pts": [
         {
@@ -419,7 +397,7 @@
       "label": "Run 1: stair panel, cut to about 1.5 ft"
     },
     {
-      "id": "s18",
+      "id": "s17",
       "type": "rect",
       "pts": [
         {
@@ -440,7 +418,7 @@
       "label": "Run 2: level panel, cut to about 3 ft"
     },
     {
-      "id": "s19",
+      "id": "s18",
       "type": "rect",
       "pts": [
         {
@@ -461,20 +439,7 @@
       "label": "Run 3: level panel, full 6 ft"
     },
     {
-      "id": "s20",
-      "type": "text",
-      "pts": [
-        {
-          "x": 87.0,
-          "y": 4.5
-        }
-      ],
-      "layer": "detail",
-      "text": "P0 39\"",
-      "size": 3.5
-    },
-    {
-      "id": "s21",
+      "id": "s19",
       "type": "text",
       "pts": [
         {
@@ -487,7 +452,7 @@
       "size": 3.5
     },
     {
-      "id": "s22",
+      "id": "s20",
       "type": "text",
       "pts": [
         {
@@ -496,11 +461,11 @@
         }
       ],
       "layer": "detail",
-      "text": "P2 48\"",
+      "text": "P2 39\"",
       "size": 3.5
     },
     {
-      "id": "s23",
+      "id": "s21",
       "type": "text",
       "pts": [
         {
@@ -513,7 +478,7 @@
       "size": 3.5
     },
     {
-      "id": "s24",
+      "id": "s22",
       "type": "text",
       "pts": [
         {
@@ -526,7 +491,7 @@
       "size": 3.5
     },
     {
-      "id": "s25",
+      "id": "s23",
       "type": "text",
       "pts": [
         {
@@ -535,11 +500,11 @@
         }
       ],
       "layer": "detail",
-      "text": "Run 0: level panel",
+      "text": "Existing rail, reused",
       "size": 3.2
     },
     {
-      "id": "s26",
+      "id": "s24",
       "type": "text",
       "pts": [
         {
@@ -548,11 +513,11 @@
         }
       ],
       "layer": "detail",
-      "text": "cut to ~2.5 ft",
+      "text": "(house to first step)",
       "size": 3.2
     },
     {
-      "id": "s27",
+      "id": "s25",
       "type": "text",
       "pts": [
         {
@@ -565,7 +530,7 @@
       "size": 3.2
     },
     {
-      "id": "s28",
+      "id": "s26",
       "type": "text",
       "pts": [
         {
@@ -578,7 +543,7 @@
       "size": 3.2
     },
     {
-      "id": "s29",
+      "id": "s27",
       "type": "text",
       "pts": [
         {
@@ -591,7 +556,7 @@
       "size": 3.2
     },
     {
-      "id": "s30",
+      "id": "s28",
       "type": "text",
       "pts": [
         {
@@ -604,7 +569,7 @@
       "size": 3.2
     },
     {
-      "id": "s31",
+      "id": "s29",
       "type": "text",
       "pts": [
         {
@@ -617,7 +582,7 @@
       "size": 3.2
     },
     {
-      "id": "s32",
+      "id": "s30",
       "type": "text",
       "pts": [
         {
@@ -630,7 +595,7 @@
       "size": 3.2
     },
     {
-      "id": "s33",
+      "id": "s31",
       "type": "text",
       "pts": [
         {
@@ -643,7 +608,7 @@
       "size": 4.5
     },
     {
-      "id": "s34",
+      "id": "s32",
       "type": "text",
       "pts": [
         {
@@ -656,7 +621,7 @@
       "size": 3.5
     },
     {
-      "id": "s35",
+      "id": "s33",
       "type": "text",
       "pts": [
         {
@@ -669,7 +634,7 @@
       "size": 4.5
     },
     {
-      "id": "s36",
+      "id": "s34",
       "type": "text",
       "pts": [
         {
@@ -682,7 +647,7 @@
       "size": 7
     },
     {
-      "id": "s37",
+      "id": "s35",
       "type": "text",
       "pts": [
         {
@@ -695,7 +660,7 @@
       "size": 7
     },
     {
-      "id": "s38",
+      "id": "s36",
       "type": "dimension",
       "pts": [
         {
@@ -710,7 +675,7 @@
       "layer": "dims"
     },
     {
-      "id": "s39",
+      "id": "s37",
       "type": "dimension",
       "pts": [
         {
@@ -725,22 +690,7 @@
       "layer": "dims"
     },
     {
-      "id": "s40",
-      "type": "dimension",
-      "pts": [
-        {
-          "x": 114.0,
-          "y": 3
-        },
-        {
-          "x": 114.0,
-          "y": 33
-        }
-      ],
-      "layer": "dims"
-    },
-    {
-      "id": "s41",
+      "id": "s38",
       "type": "dimension",
       "pts": [
         {
@@ -755,7 +705,7 @@
       "layer": "dims"
     },
     {
-      "id": "s42",
+      "id": "s39",
       "type": "dimension",
       "pts": [
         {
@@ -770,7 +720,7 @@
       "layer": "dims"
     },
     {
-      "id": "s43",
+      "id": "s40",
       "type": "text",
       "pts": [
         {
@@ -783,7 +733,7 @@
       "size": 4
     },
     {
-      "id": "s44",
+      "id": "s41",
       "type": "text",
       "pts": [
         {
@@ -792,11 +742,11 @@
         }
       ],
       "layer": "detail",
-      "text": "surface-mounted to the new concrete with 1/4 x 2-3/4 screw anchors, nothing on the house (P0 stands just off the wall).",
+      "text": "surface-mounted to the new concrete with 1/4 x 2-3/4 screw anchors, nothing new on the house.",
       "size": 4
     },
     {
-      "id": "s45",
+      "id": "s42",
       "type": "text",
       "pts": [
         {
