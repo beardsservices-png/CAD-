@@ -136,6 +136,27 @@ export const EXAMPLES = [
     teaches: ["Existing (reference only) is ghosted", "3D Preview shows the three 8 in levels"],
   },
   {
+    id: "seger-railing-plan",
+    file: "examples/seger-railing-plan.json",
+    name: "Seger Front Steps A - railing (Deckorators) — plan (overhead)",
+    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four posts surface-mounted to the new concrete, nothing on the house. Window side: stair panel (P1 39 in to P2 48 in) then a level panel to the corner (P3 39 in); front: one full 6 ft panel to P4 (39 in), garage end left open. Upper landing runs to the window-side edge.",
+    teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
+  },
+  {
+    id: "seger-railing-front",
+    file: "examples/seger-railing-front.json",
+    name: "Seger Front Steps A - railing (Deckorators) — front view (elevation)",
+    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four posts surface-mounted to the new concrete, nothing on the house. Window side: stair panel (P1 39 in to P2 48 in) then a level panel to the corner (P3 39 in); front: one full 6 ft panel to P4 (39 in), garage end left open. Upper landing runs to the window-side edge.",
+    teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
+  },
+  {
+    id: "seger-railing-side",
+    file: "examples/seger-railing-side.json",
+    name: "Seger Front Steps A - railing (Deckorators) — window side (elevation)",
+    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four posts surface-mounted to the new concrete, nothing on the house. Window side: stair panel (P1 39 in to P2 48 in) then a level panel to the corner (P3 39 in); front: one full 6 ft panel to P4 (39 in), garage end left open. Upper landing runs to the window-side edge.",
+    teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
+  },
+  {
     id: "seger-steps-b-plan",
     file: "examples/seger-steps-b-plan.json",
     name: "Seger Front Steps B (angled) — plan (overhead)",

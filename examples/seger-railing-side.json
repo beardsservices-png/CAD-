@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "name": "Seger Front Steps A - railing (Deckorators) — window side (elevation)",
+  "viewMode": "elevation",
+  "layers": [
+    {
+      "id": "existing",
+      "name": "Existing",
+      "color": "#94a3b8",
+      "visible": true
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete (poured)",
+      "color": "#475569",
+      "visible": true
+    },
+    {
+      "id": "rail",
+      "name": "Railing (Deckorators, matte black)",
+      "color": "#111827",
+      "visible": true
+    },
+    {
+      "id": "dims",
+      "name": "Dimensions",
+      "color": "#64748b",
+      "visible": true
+    },
+    {
+      "id": "detail",
+      "name": "Notes",
+      "color": "#334155",
+      "visible": true
+    }
+  ],
+  "activeLayer": "existing",
+  "shapes": [
+    {
+      "id": "s1",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -6,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": -104.0
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "brick",
+      "fill": "light",
+      "elevation": 0,
+      "height": 84,
+      "label": "House wall (existing)",
+      "locked": true
+    },
+    {
+      "id": "s2",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": -16.0
+        },
+        {
+          "x": 36.0,
+          "y": -24.0
+        }
+      ],
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "elevation": 0,
+      "height": 84.0,
+      "label": "Upper landing",
+      "locked": true
+    },
+    {
+      "id": "s3",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": -8.0
+        },
+        {
+          "x": 48.0,
+          "y": -16.0
+        }
+      ],
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "elevation": 0,
+      "height": 84.0,
+      "label": "Middle step",
+      "locked": true
+    },
+    {
+      "id": "s4",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 92.0,
+          "y": -8.0
+        }
+      ],
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "elevation": 0,
+      "height": 96.0,
+      "label": "Lower landing",
+      "locked": true
+    },
+    {
+      "id": "s5",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 31.75,
+          "y": -24.0
+        },
+        {
+          "x": 34.25,
+          "y": -63.0
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 1,
+      "height": 2.5,
+      "label": "Post P1, 39 in"
+    },
+    {
+      "id": "s6",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": -8.0
+        },
+        {
+          "x": 52.25,
+          "y": -56.0
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 1,
+      "height": 2.5,
+      "label": "Post P2, 48 in"
+    },
+    {
+      "id": "s7",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 87.75,
+          "y": -8.0
+        },
+        {
+          "x": 90.25,
+          "y": -47.0
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 1,
+      "height": 2.5,
+      "label": "Post P3, 39 in"
+    },
+    {
+      "id": "s8",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 34.25,
+          "y": -61.167
+        },
+        {
+          "x": 49.75,
+          "y": -50.833
+        },
+        {
+          "x": 49.75,
+          "y": -19.833
+        },
+        {
+          "x": 34.25,
+          "y": -30.167
+        }
+      ],
+      "closed": true,
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "light",
+      "elevation": 1,
+      "height": 1,
+      "label": "Run 1: stair panel (cut to fit)"
+    },
+    {
+      "id": "s9",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 52.25,
+          "y": -11.5
+        },
+        {
+          "x": 87.75,
+          "y": -44.0
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "light",
+      "elevation": 1,
+      "height": 1,
+      "label": "Run 2: level panel, cut to about 3 ft"
+    },
+    {
+      "id": "s10",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 33,
+          "y": 12
+        },
+        {
+          "x": 51,
+          "y": 12
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s11",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 51,
+          "y": 12
+        },
+        {
+          "x": 89,
+          "y": 12
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s12",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 102.0,
+          "y": -8.0
+        },
+        {
+          "x": 102.0,
+          "y": -44.0
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s13",
+      "type": "text",
+      "pts": [
+        {
+          "x": 33,
+          "y": -66.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P1 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s14",
+      "type": "text",
+      "pts": [
+        {
+          "x": 51,
+          "y": -59.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P2 48\"",
+      "size": 3.5
+    },
+    {
+      "id": "s15",
+      "type": "text",
+      "pts": [
+        {
+          "x": 89,
+          "y": -50.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P3 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s16",
+      "type": "text",
+      "pts": [
+        {
+          "x": 42,
+          "y": -62.0
+        }
+      ],
+      "layer": "detail",
+      "text": "stair panel, 2 risers of 8 in",
+      "size": 3.2
+    },
+    {
+      "id": "s17",
+      "type": "text",
+      "pts": [
+        {
+          "x": 70,
+          "y": -48.0
+        }
+      ],
+      "layer": "detail",
+      "text": "level panel ~3 ft",
+      "size": 3.2
+    },
+    {
+      "id": "s18",
+      "type": "text",
+      "pts": [
+        {
+          "x": -6,
+          "y": -112.0
+        }
+      ],
+      "layer": "detail",
+      "text": "Window side, seen from the window end. House at left, yard at right.",
+      "size": 4.5
+    }
+  ]
+}

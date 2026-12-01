@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "name": "Seger Front Steps A - railing (Deckorators) — plan (overhead)",
+  "viewMode": "plan",
+  "layers": [
+    {
+      "id": "existing",
+      "name": "Existing",
+      "color": "#94a3b8",
+      "visible": true
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete (poured)",
+      "color": "#475569",
+      "visible": true
+    },
+    {
+      "id": "rail",
+      "name": "Railing (Deckorators, matte black)",
+      "color": "#111827",
+      "visible": true
+    },
+    {
+      "id": "dims",
+      "name": "Dimensions",
+      "color": "#64748b",
+      "visible": true
+    },
+    {
+      "id": "detail",
+      "name": "Notes",
+      "color": "#334155",
+      "visible": true
+    }
+  ],
+  "activeLayer": "existing",
+  "shapes": [
+    {
+      "id": "s1",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": -6
+        },
+        {
+          "x": 140,
+          "y": 0
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "brick",
+      "fill": "light",
+      "height": 104.0,
+      "label": "House wall, brick (existing)",
+      "locked": true
+    },
+    {
+      "id": "s2",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -140,
+          "y": 43.0
+        },
+        {
+          "x": 0,
+          "y": 48.0
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "brick",
+      "fill": "light",
+      "height": 104.0,
+      "label": "Garage front wall, brick (existing)",
+      "locked": true
+    },
+    {
+      "id": "s3",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -5,
+          "y": -6
+        },
+        {
+          "x": 0,
+          "y": 43.0
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "brick",
+      "fill": "light",
+      "height": 104.0,
+      "label": "Garage side wall, brick (existing)",
+      "locked": true
+    },
+    {
+      "id": "s4",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -129.0,
+          "y": 45.0
+        },
+        {
+          "x": -33.0,
+          "y": 47.0
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "fill": "light",
+      "height": 84,
+      "label": "Garage door (existing)",
+      "locked": true
+    },
+    {
+      "id": "s5",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.25,
+          "y": -5
+        },
+        {
+          "x": 39.25,
+          "y": -1.5
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "wood",
+      "fill": "light",
+      "elevation": 25.0,
+      "height": 80,
+      "label": "Entry door (existing)",
+      "locked": true
+    },
+    {
+      "id": "s6",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 1.5,
+          "y": -1.5
+        },
+        {
+          "x": 41.0,
+          "y": 0.5
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "material": "metal",
+      "fill": "light",
+      "elevation": 25.0,
+      "height": 81,
+      "label": "Storm door (existing)",
+      "locked": true
+    },
+    {
+      "id": "s7",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 58.0,
+          "y": 0
+        },
+        {
+          "x": 73.0,
+          "y": 1.25
+        }
+      ],
+      "layer": "existing",
+      "existing": true,
+      "fill": "light",
+      "elevation": 49.0,
+      "height": 58.5,
+      "label": "Shutter (existing)",
+      "locked": true
+    },
+    {
+      "id": "s8",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 84.0,
+          "y": 0
+        },
+        {
+          "x": 84.0,
+          "y": 36.0
+        },
+        {
+          "x": 0,
+          "y": 36.0
+        }
+      ],
+      "closed": true,
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "height": 24.0,
+      "label": "Upper landing, poured (24 in up)",
+      "locked": true
+    },
+    {
+      "id": "s9",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 0,
+          "y": 36.0
+        },
+        {
+          "x": 84.0,
+          "y": 36.0
+        },
+        {
+          "x": 84.0,
+          "y": 48.0
+        },
+        {
+          "x": 0,
+          "y": 48.0
+        }
+      ],
+      "closed": true,
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "height": 16.0,
+      "label": "Middle step, poured (16 in up)",
+      "locked": true
+    },
+    {
+      "id": "s10",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -12.0,
+          "y": 48.0
+        },
+        {
+          "x": 84.0,
+          "y": 48.0
+        },
+        {
+          "x": 84.0,
+          "y": 92.0
+        },
+        {
+          "x": -12.0,
+          "y": 92.0
+        }
+      ],
+      "closed": true,
+      "layer": "concrete",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "height": 8.0,
+      "label": "Lower landing, poured (8 in up)",
+      "locked": true
+    },
+    {
+      "id": "s11",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 81.75,
+          "y": 31.75
+        },
+        {
+          "x": 84.25,
+          "y": 34.25
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 24.0,
+      "height": 39,
+      "label": "Post P1, 39 in, surface-mount (4 anchors)"
+    },
+    {
+      "id": "s12",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 81.75,
+          "y": 49.75
+        },
+        {
+          "x": 84.25,
+          "y": 52.25
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 8.0,
+      "height": 48,
+      "label": "Post P2, 48 in, surface-mount (4 anchors)"
+    },
+    {
+      "id": "s13",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 81.75,
+          "y": 87.75
+        },
+        {
+          "x": 84.25,
+          "y": 90.25
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 8.0,
+      "height": 39,
+      "label": "Post P3, 39 in, surface-mount (4 anchors)"
+    },
+    {
+      "id": "s14",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 9.75,
+          "y": 87.75
+        },
+        {
+          "x": 12.25,
+          "y": 90.25
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 8.0,
+      "height": 39,
+      "label": "Post P4, 39 in, surface-mount (4 anchors)"
+    },
+    {
+      "id": "s15",
+      "type": "line",
+      "pts": [
+        {
+          "x": 83.0,
+          "y": 34.25
+        },
+        {
+          "x": 83.0,
+          "y": 49.75
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "height": 0,
+      "label": "Run 1: stair panel, cut to about 1.5 ft"
+    },
+    {
+      "id": "s16",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 82.25,
+          "y": 52.25
+        },
+        {
+          "x": 83.75,
+          "y": 87.75
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 42.0,
+      "height": 2,
+      "label": "Run 2: level panel, cut to about 3 ft"
+    },
+    {
+      "id": "s17",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 12.25,
+          "y": 88.25
+        },
+        {
+          "x": 81.75,
+          "y": 89.75
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 42.0,
+      "height": 2,
+      "label": "Run 3: level panel, full 6 ft"
+    },
+    {
+      "id": "s18",
+      "type": "text",
+      "pts": [
+        {
+          "x": 87.0,
+          "y": 34.5
+        }
+      ],
+      "layer": "detail",
+      "text": "P1 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s19",
+      "type": "text",
+      "pts": [
+        {
+          "x": 87.0,
+          "y": 52.5
+        }
+      ],
+      "layer": "detail",
+      "text": "P2 48\"",
+      "size": 3.5
+    },
+    {
+      "id": "s20",
+      "type": "text",
+      "pts": [
+        {
+          "x": 87.0,
+          "y": 90.5
+        }
+      ],
+      "layer": "detail",
+      "text": "P3 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s21",
+      "type": "text",
+      "pts": [
+        {
+          "x": 9.0,
+          "y": 90.5
+        }
+      ],
+      "layer": "detail",
+      "text": "P4 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s22",
+      "type": "text",
+      "pts": [
+        {
+          "x": 91.0,
+          "y": 42
+        }
+      ],
+      "layer": "detail",
+      "text": "Run 1: stair panel",
+      "size": 3.2
+    },
+    {
+      "id": "s23",
+      "type": "text",
+      "pts": [
+        {
+          "x": 91.0,
+          "y": 46
+        }
+      ],
+      "layer": "detail",
+      "text": "cut to ~1.5-2 ft",
+      "size": 3.2
+    },
+    {
+      "id": "s24",
+      "type": "text",
+      "pts": [
+        {
+          "x": 91.0,
+          "y": 70
+        }
+      ],
+      "layer": "detail",
+      "text": "Run 2: level panel",
+      "size": 3.2
+    },
+    {
+      "id": "s25",
+      "type": "text",
+      "pts": [
+        {
+          "x": 91.0,
+          "y": 74
+        }
+      ],
+      "layer": "detail",
+      "text": "cut to ~3 ft",
+      "size": 3.2
+    },
+    {
+      "id": "s26",
+      "type": "text",
+      "pts": [
+        {
+          "x": 47,
+          "y": 98.0
+        }
+      ],
+      "layer": "detail",
+      "text": "Run 3: full 6 ft level panel (72 in c-c)",
+      "size": 3.2
+    },
+    {
+      "id": "s27",
+      "type": "text",
+      "pts": [
+        {
+          "x": -1,
+          "y": 98.0
+        }
+      ],
+      "layer": "detail",
+      "text": "open ~2 ft",
+      "size": 3.2
+    },
+    {
+      "id": "s28",
+      "type": "text",
+      "pts": [
+        {
+          "x": 24,
+          "y": 14
+        }
+      ],
+      "layer": "detail",
+      "text": "UPPER LANDING (24 in)",
+      "size": 4.5
+    },
+    {
+      "id": "s29",
+      "type": "text",
+      "pts": [
+        {
+          "x": 30,
+          "y": 43
+        }
+      ],
+      "layer": "detail",
+      "text": "MIDDLE STEP (16 in)",
+      "size": 3.5
+    },
+    {
+      "id": "s30",
+      "type": "text",
+      "pts": [
+        {
+          "x": 30,
+          "y": 66
+        }
+      ],
+      "layer": "detail",
+      "text": "LOWER LANDING (8 in)",
+      "size": 4.5
+    },
+    {
+      "id": "s31",
+      "type": "text",
+      "pts": [
+        {
+          "x": -80,
+          "y": 88.0
+        }
+      ],
+      "layer": "detail",
+      "text": "DRIVEWAY",
+      "size": 7
+    },
+    {
+      "id": "s32",
+      "type": "text",
+      "pts": [
+        {
+          "x": -80,
+          "y": 22.0
+        }
+      ],
+      "layer": "detail",
+      "text": "GARAGE",
+      "size": 7
+    },
+    {
+      "id": "s33",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 11,
+          "y": 106.0
+        },
+        {
+          "x": 83.0,
+          "y": 106.0
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s34",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": -12.0,
+          "y": 114.0
+        },
+        {
+          "x": 84.0,
+          "y": 114.0
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s35",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 114.0,
+          "y": 33
+        },
+        {
+          "x": 114.0,
+          "y": 51
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s36",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 114.0,
+          "y": 51
+        },
+        {
+          "x": 114.0,
+          "y": 89
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s37",
+      "type": "text",
+      "pts": [
+        {
+          "x": -96,
+          "y": 128.0
+        }
+      ],
+      "layer": "detail",
+      "text": "Deckorators Pre-Assembled Aluminum, matte black, 36 in rail. Free-standing: every post",
+      "size": 4
+    },
+    {
+      "id": "s38",
+      "type": "text",
+      "pts": [
+        {
+          "x": -96,
+          "y": 133.0
+        }
+      ],
+      "layer": "detail",
+      "text": "surface-mounted to the new concrete with 1/4 x 2-3/4 screw anchors, nothing on the house.",
+      "size": 4
+    },
+    {
+      "id": "s39",
+      "type": "text",
+      "pts": [
+        {
+          "x": -96,
+          "y": 138.0
+        }
+      ],
+      "layer": "detail",
+      "text": "Cut panels equally off both ends so the end baluster gaps match.",
+      "size": 4
+    }
+  ]
+}
