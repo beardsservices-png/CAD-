@@ -129,6 +129,27 @@
       "type": "rect",
       "pts": [
         {
+          "x": 1.75,
+          "y": -24.0
+        },
+        {
+          "x": 4.25,
+          "y": -63.0
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 1,
+      "height": 2.5,
+      "label": "Post P0, 39 in"
+    },
+    {
+      "id": "s6",
+      "type": "rect",
+      "pts": [
+        {
           "x": 31.75,
           "y": -24.0
         },
@@ -146,7 +167,7 @@
       "label": "Post P1, 39 in"
     },
     {
-      "id": "s6",
+      "id": "s7",
       "type": "rect",
       "pts": [
         {
@@ -167,7 +188,7 @@
       "label": "Post P2, 48 in"
     },
     {
-      "id": "s7",
+      "id": "s8",
       "type": "rect",
       "pts": [
         {
@@ -188,7 +209,41 @@
       "label": "Post P3, 39 in"
     },
     {
-      "id": "s8",
+      "id": "s9",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 4.25,
+          "y": -27.5
+        },
+        {
+          "x": 31.75,
+          "y": -60.0
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "light",
+      "elevation": 1,
+      "height": 1,
+      "label": "Run 0: level panel, cut to about 2.5 ft"
+    },
+    {
+      "id": "s10",
+      "type": "text",
+      "pts": [
+        {
+          "x": 3,
+          "y": -66.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P0 39\"",
+      "size": 3.5
+    },
+    {
+      "id": "s11",
       "type": "polygon",
       "pts": [
         {
@@ -218,7 +273,7 @@
       "label": "Run 1: stair panel (cut to fit)"
     },
     {
-      "id": "s9",
+      "id": "s12",
       "type": "rect",
       "pts": [
         {
@@ -239,7 +294,22 @@
       "label": "Run 2: level panel, cut to about 3 ft"
     },
     {
-      "id": "s10",
+      "id": "s13",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 3,
+          "y": 12
+        },
+        {
+          "x": 33,
+          "y": 12
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s14",
       "type": "dimension",
       "pts": [
         {
@@ -254,7 +324,7 @@
       "layer": "dims"
     },
     {
-      "id": "s11",
+      "id": "s15",
       "type": "dimension",
       "pts": [
         {
@@ -269,7 +339,7 @@
       "layer": "dims"
     },
     {
-      "id": "s12",
+      "id": "s16",
       "type": "dimension",
       "pts": [
         {
@@ -284,7 +354,7 @@
       "layer": "dims"
     },
     {
-      "id": "s13",
+      "id": "s17",
       "type": "text",
       "pts": [
         {
@@ -297,7 +367,7 @@
       "size": 3.5
     },
     {
-      "id": "s14",
+      "id": "s18",
       "type": "text",
       "pts": [
         {
@@ -310,7 +380,7 @@
       "size": 3.5
     },
     {
-      "id": "s15",
+      "id": "s19",
       "type": "text",
       "pts": [
         {
@@ -323,7 +393,7 @@
       "size": 3.5
     },
     {
-      "id": "s16",
+      "id": "s20",
       "type": "text",
       "pts": [
         {
@@ -336,7 +406,7 @@
       "size": 3.2
     },
     {
-      "id": "s17",
+      "id": "s21",
       "type": "text",
       "pts": [
         {
@@ -349,7 +419,7 @@
       "size": 3.2
     },
     {
-      "id": "s18",
+      "id": "s22",
       "type": "text",
       "pts": [
         {
