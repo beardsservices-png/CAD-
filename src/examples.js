@@ -157,20 +157,6 @@ export const EXAMPLES = [
     teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
   },
   {
-    id: "seger-steps-b-plan",
-    file: "examples/seger-steps-b-plan.json",
-    name: "Seger Front Steps B (angled) — plan (overhead)",
-    blurb: "John Seger front steps (17 Nov): 72 x 36 upper landing at the door, 12 in step out to the garage corner, 44 in lower landing, one step down to the driveway; four 6 in steps; handrail on the window side and front. Version B: from the storm-door latch, the landing edge kicks out 22.5 deg and step 3 out 45 deg.",
-    teaches: ["Existing (reference only) is ghosted", "3D Preview shows the four 6 in levels"],
-  },
-  {
-    id: "seger-steps-b-front",
-    file: "examples/seger-steps-b-front.json",
-    name: "Seger Front Steps B (angled) — front view (elevation)",
-    blurb: "John Seger front steps (17 Nov): 72 x 36 upper landing at the door, 12 in step out to the garage corner, 44 in lower landing, one step down to the driveway; four 6 in steps; handrail on the window side and front. Version B (angled).",
-    teaches: ["Existing (reference only) is ghosted", "3D Preview shows the four 6 in levels"],
-  },
-  {
     id: "giles-transom-windows-elevation",
     file: "examples/giles-transom-windows-elevation.json",
     name: "Giles Porch — transom windows (elevation)",
