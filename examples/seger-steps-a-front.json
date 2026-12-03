@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "name": "Seger Front Steps A (as formed) — front view (elevation)",
+  "name": "Seger Front Steps - as poured 19 Nov, concrete record \u2014 front view (elevation)",
   "viewMode": "elevation",
   "layers": [
     {
@@ -23,9 +23,9 @@
     },
     {
       "id": "rail",
-      "name": "Handrail",
+      "name": "Old handrail idea (replaced: see railing (steel) drawings)",
       "color": "#111827",
-      "visible": true
+      "visible": false
     },
     {
       "id": "dims",
