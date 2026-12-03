@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "name": "Seger Front Steps A - railing (Deckorators) — front view (elevation)",
+  "name": "Seger Front Steps A - railing (steel) — front view (elevation)",
   "viewMode": "elevation",
   "layers": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "id": "rail",
-      "name": "Railing (Deckorators, matte black)",
+      "name": "Railing (RELIABILT black sand steel)",
       "color": "#111827",
       "visible": true
     },
@@ -237,96 +237,117 @@
       "type": "rect",
       "pts": [
         {
-          "x": 81.75,
+          "x": 82.0,
           "y": -24.0
         },
         {
-          "x": 84.25,
-          "y": -63.0
+          "x": 84.0,
+          "y": -60.0
         }
       ],
       "layer": "rail",
       "step": 1,
       "material": "metal",
       "fill": "solid",
-      "elevation": 57.75,
-      "height": 2.5,
-      "label": "Post P1, 39 in"
+      "elevation": 88.0,
+      "height": 2.0,
+      "label": "Post P0, 36 in"
     },
     {
       "id": "s11",
       "type": "rect",
       "pts": [
         {
-          "x": 81.75,
-          "y": -8.0
+          "x": 82.0,
+          "y": -24.0
         },
         {
-          "x": 84.25,
-          "y": -47.0
+          "x": 84.0,
+          "y": -60.0
         }
       ],
       "layer": "rail",
       "step": 1,
       "material": "metal",
       "fill": "solid",
-      "elevation": 39.75,
-      "height": 2.5,
-      "label": "Post P2, 39 in"
+      "elevation": 58.0,
+      "height": 2.0,
+      "label": "Post P1, 36 in"
     },
     {
       "id": "s12",
       "type": "rect",
       "pts": [
         {
-          "x": 81.75,
+          "x": 82.0,
           "y": -8.0
         },
         {
-          "x": 84.25,
-          "y": -47.0
+          "x": 84.0,
+          "y": -44.0
         }
       ],
       "layer": "rail",
       "step": 1,
       "material": "metal",
       "fill": "solid",
-      "elevation": 1.75,
-      "height": 2.5,
-      "label": "Post P3, 39 in"
+      "elevation": 40.0,
+      "height": 2.0,
+      "label": "Post P2, 36 in"
     },
     {
       "id": "s13",
       "type": "rect",
       "pts": [
         {
-          "x": 9.75,
+          "x": 82.0,
           "y": -8.0
         },
         {
-          "x": 12.25,
-          "y": -47.0
+          "x": 84.0,
+          "y": -44.0
         }
       ],
       "layer": "rail",
       "step": 1,
       "material": "metal",
       "fill": "solid",
-      "elevation": 1.75,
-      "height": 2.5,
-      "label": "Post P4, 39 in"
+      "elevation": 2.0,
+      "height": 2.0,
+      "label": "Post P3, 36 in"
     },
     {
       "id": "s14",
       "type": "rect",
       "pts": [
         {
-          "x": 12.25,
+          "x": 10.0,
+          "y": -8.0
+        },
+        {
+          "x": 12.0,
+          "y": -44.0
+        }
+      ],
+      "layer": "rail",
+      "step": 1,
+      "material": "metal",
+      "fill": "solid",
+      "elevation": 2.0,
+      "height": 2.0,
+      "label": "Post P4, 36 in"
+    },
+    {
+      "id": "s15",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 12.0,
           "y": -11.5
         },
         {
-          "x": 81.75,
-          "y": -44.0
+          "x": 82.0,
+          "y": -43.0
         }
       ],
       "layer": "rail",
@@ -338,7 +359,7 @@
       "label": "Run 3: level panel, full 6 ft"
     },
     {
-      "id": "s15",
+      "id": "s16",
       "type": "dimension",
       "pts": [
         {
@@ -353,7 +374,7 @@
       "layer": "dims"
     },
     {
-      "id": "s16",
+      "id": "s17",
       "type": "dimension",
       "pts": [
         {
@@ -362,23 +383,10 @@
         },
         {
           "x": 96.0,
-          "y": -44.0
+          "y": -43.0
         }
       ],
       "layer": "dims"
-    },
-    {
-      "id": "s17",
-      "type": "text",
-      "pts": [
-        {
-          "x": 89.0,
-          "y": -66.0
-        }
-      ],
-      "layer": "detail",
-      "text": "P1 39\" (on the upper landing)",
-      "size": 3.5
     },
     {
       "id": "s18",
@@ -386,11 +394,11 @@
       "pts": [
         {
           "x": 89.0,
-          "y": -49.0
+          "y": -63.0
         }
       ],
       "layer": "detail",
-      "text": "P2 / P3 39\" behind",
+      "text": "P0 / P1 36\" (on the upper landing)",
       "size": 3.5
     },
     {
@@ -398,16 +406,29 @@
       "type": "text",
       "pts": [
         {
-          "x": 5,
-          "y": -50.0
+          "x": 89.0,
+          "y": -46.0
         }
       ],
       "layer": "detail",
-      "text": "P4 39\"",
+      "text": "P2 / P3 36\" behind",
       "size": 3.5
     },
     {
       "id": "s20",
+      "type": "text",
+      "pts": [
+        {
+          "x": 5,
+          "y": -47.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P4 36\"",
+      "size": 3.5
+    },
+    {
+      "id": "s21",
       "type": "text",
       "pts": [
         {
@@ -420,12 +441,12 @@
       "size": 3.5
     },
     {
-      "id": "s21",
+      "id": "s22",
       "type": "text",
       "pts": [
         {
           "x": 108.0,
-          "y": -26.0
+          "y": -25.5
         }
       ],
       "layer": "detail",
@@ -433,7 +454,7 @@
       "size": 4
     },
     {
-      "id": "s22",
+      "id": "s23",
       "type": "text",
       "pts": [
         {
@@ -442,7 +463,7 @@
         }
       ],
       "layer": "detail",
-      "text": "Front view, standing in the yard. Railing: Deckorators matte black aluminum.",
+      "text": "Front view, standing in the yard. Railing: RELIABILT black sand steel.",
       "size": 4.5
     }
   ]

@@ -138,22 +138,22 @@ export const EXAMPLES = [
   {
     id: "seger-railing-plan",
     file: "examples/seger-railing-plan.json",
-    name: "Seger Front Steps A - railing (Deckorators) — plan (overhead)",
-    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four 39 in posts surface-mounted to the new concrete, nothing on the house. Window side: the existing angled rail is reused from the house to the first step, then a stair panel (P1 to P2) then a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open. Upper landing runs to the window-side edge.",
+    name: "Seger Front Steps A - railing (steel) — plan (overhead)",
+    blurb: "John Seger front steps railing (3 Dec 2026): RELIABILT black sand steel, 36 in rail kits on brackets, five 2 x 2 in x 3 ft posts surface-mounted to the new concrete, nothing on the house. Window side: a level panel on the upper landing from the house end (P0) to P1, a stair panel down the step-down (P1 to P2), a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open.",
     teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
   },
   {
     id: "seger-railing-front",
     file: "examples/seger-railing-front.json",
-    name: "Seger Front Steps A - railing (Deckorators) — front view (elevation)",
-    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four 39 in posts surface-mounted to the new concrete, nothing on the house. Window side: the existing angled rail is reused from the house to the first step, then a stair panel (P1 to P2) then a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open. Upper landing runs to the window-side edge.",
+    name: "Seger Front Steps A - railing (steel) — front view (elevation)",
+    blurb: "John Seger front steps railing (3 Dec 2026): RELIABILT black sand steel, 36 in rail kits on brackets, five 2 x 2 in x 3 ft posts surface-mounted to the new concrete, nothing on the house. Window side: a level panel on the upper landing from the house end (P0) to P1, a stair panel down the step-down (P1 to P2), a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open.",
     teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
   },
   {
     id: "seger-railing-side",
     file: "examples/seger-railing-side.json",
-    name: "Seger Front Steps A - railing (Deckorators) — window side (elevation)",
-    blurb: "John Seger front steps railing (1 Dec 2026): Deckorators Pre-Assembled Aluminum, matte black, 36 in. Free-standing, four 39 in posts surface-mounted to the new concrete, nothing on the house. Window side: the existing angled rail is reused from the house to the first step, then a stair panel (P1 to P2) then a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open. Upper landing runs to the window-side edge.",
+    name: "Seger Front Steps A - railing (steel) — window side (elevation)",
+    blurb: "John Seger front steps railing (3 Dec 2026): RELIABILT black sand steel, 36 in rail kits on brackets, five 2 x 2 in x 3 ft posts surface-mounted to the new concrete, nothing on the house. Window side: a level panel on the upper landing from the house end (P0) to P1, a stair panel down the step-down (P1 to P2), a level panel to the corner (P3); front: one full 6 ft panel to P4, garage end left open.",
     teaches: ["Build steps: posts first, then the panels", "Existing (reference only): the poured steps are ghosted"],
   },
   {

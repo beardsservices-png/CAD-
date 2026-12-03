@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "name": "Seger Front Steps A - railing (Deckorators) — window side (elevation)",
+  "name": "Seger Front Steps A - railing (steel) — window side (elevation)",
   "viewMode": "elevation",
   "layers": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "id": "rail",
-      "name": "Railing (Deckorators, matte black)",
+      "name": "Railing (RELIABILT black sand steel)",
       "color": "#111827",
       "visible": true
     },
@@ -129,12 +129,12 @@
       "type": "rect",
       "pts": [
         {
-          "x": 31.75,
+          "x": 2.0,
           "y": -24.0
         },
         {
-          "x": 34.25,
-          "y": -63.0
+          "x": 4.0,
+          "y": -60.0
         }
       ],
       "layer": "rail",
@@ -142,20 +142,20 @@
       "material": "metal",
       "fill": "solid",
       "elevation": 1,
-      "height": 2.5,
-      "label": "Post P1, 39 in"
+      "height": 2.0,
+      "label": "Post P0, 36 in"
     },
     {
       "id": "s6",
       "type": "rect",
       "pts": [
         {
-          "x": 49.75,
-          "y": -8.0
+          "x": 32.0,
+          "y": -24.0
         },
         {
-          "x": 52.25,
-          "y": -47.0
+          "x": 34.0,
+          "y": -60.0
         }
       ],
       "layer": "rail",
@@ -163,20 +163,20 @@
       "material": "metal",
       "fill": "solid",
       "elevation": 1,
-      "height": 2.5,
-      "label": "Post P2, 39 in"
+      "height": 2.0,
+      "label": "Post P1, 36 in"
     },
     {
       "id": "s7",
       "type": "rect",
       "pts": [
         {
-          "x": 87.75,
+          "x": 50.0,
           "y": -8.0
         },
         {
-          "x": 90.25,
-          "y": -47.0
+          "x": 52.0,
+          "y": -44.0
         }
       ],
       "layer": "rail",
@@ -184,20 +184,20 @@
       "material": "metal",
       "fill": "solid",
       "elevation": 1,
-      "height": 2.5,
-      "label": "Post P3, 39 in"
+      "height": 2.0,
+      "label": "Post P2, 36 in"
     },
     {
       "id": "s8",
       "type": "rect",
       "pts": [
         {
-          "x": 87.75,
+          "x": 88.0,
           "y": -8.0
         },
         {
-          "x": 90.25,
-          "y": -47.0
+          "x": 90.0,
+          "y": -44.0
         }
       ],
       "layer": "rail",
@@ -205,28 +205,62 @@
       "material": "metal",
       "fill": "solid",
       "elevation": 1,
-      "height": 2.5,
-      "label": "Post P4, 39 in"
+      "height": 2.0,
+      "label": "Post P3, 36 in"
     },
     {
       "id": "s9",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 4.0,
+          "y": -27.5
+        },
+        {
+          "x": 32.0,
+          "y": -59.0
+        }
+      ],
+      "layer": "rail",
+      "step": 2,
+      "material": "metal",
+      "fill": "light",
+      "elevation": 1,
+      "height": 1,
+      "label": "Run 0: level panel, cut to about 2.3 ft"
+    },
+    {
+      "id": "s10",
+      "type": "text",
+      "pts": [
+        {
+          "x": 3,
+          "y": -63.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P0 36\"",
+      "size": 3.5
+    },
+    {
+      "id": "s11",
       "type": "polygon",
       "pts": [
         {
-          "x": 34.25,
-          "y": -61.167
+          "x": 34.0,
+          "y": -60.333
         },
         {
-          "x": 49.75,
-          "y": -46.0
+          "x": 50.0,
+          "y": -43.0
         },
         {
-          "x": 49.75,
-          "y": -15.0
+          "x": 50.0,
+          "y": -12.0
         },
         {
-          "x": 34.25,
-          "y": -30.167
+          "x": 34.0,
+          "y": -29.333
         }
       ],
       "closed": true,
@@ -239,16 +273,16 @@
       "label": "Run 1: stair panel (cut to fit)"
     },
     {
-      "id": "s10",
+      "id": "s12",
       "type": "rect",
       "pts": [
         {
-          "x": 52.25,
+          "x": 52.0,
           "y": -11.5
         },
         {
-          "x": 87.75,
-          "y": -44.0
+          "x": 88.0,
+          "y": -43.0
         }
       ],
       "layer": "rail",
@@ -260,7 +294,22 @@
       "label": "Run 2: level panel, cut to about 3 ft"
     },
     {
-      "id": "s11",
+      "id": "s13",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 3,
+          "y": 12
+        },
+        {
+          "x": 33,
+          "y": 12
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s14",
       "type": "dimension",
       "pts": [
         {
@@ -275,7 +324,7 @@
       "layer": "dims"
     },
     {
-      "id": "s12",
+      "id": "s15",
       "type": "dimension",
       "pts": [
         {
@@ -290,7 +339,7 @@
       "layer": "dims"
     },
     {
-      "id": "s13",
+      "id": "s16",
       "type": "dimension",
       "pts": [
         {
@@ -299,57 +348,57 @@
         },
         {
           "x": 102.0,
-          "y": -44.0
+          "y": -43.0
         }
       ],
       "layer": "dims"
-    },
-    {
-      "id": "s14",
-      "type": "text",
-      "pts": [
-        {
-          "x": 33,
-          "y": -66.0
-        }
-      ],
-      "layer": "detail",
-      "text": "P1 39\"",
-      "size": 3.5
-    },
-    {
-      "id": "s15",
-      "type": "text",
-      "pts": [
-        {
-          "x": 51,
-          "y": -50.0
-        }
-      ],
-      "layer": "detail",
-      "text": "P2 39\"",
-      "size": 3.5
-    },
-    {
-      "id": "s16",
-      "type": "text",
-      "pts": [
-        {
-          "x": 89,
-          "y": -50.0
-        }
-      ],
-      "layer": "detail",
-      "text": "P3 39\"",
-      "size": 3.5
     },
     {
       "id": "s17",
       "type": "text",
       "pts": [
         {
+          "x": 33,
+          "y": -63.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P1 36\"",
+      "size": 3.5
+    },
+    {
+      "id": "s18",
+      "type": "text",
+      "pts": [
+        {
+          "x": 51,
+          "y": -47.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P2 36\"",
+      "size": 3.5
+    },
+    {
+      "id": "s19",
+      "type": "text",
+      "pts": [
+        {
+          "x": 89,
+          "y": -47.0
+        }
+      ],
+      "layer": "detail",
+      "text": "P3 36\"",
+      "size": 3.5
+    },
+    {
+      "id": "s20",
+      "type": "text",
+      "pts": [
+        {
           "x": 42,
-          "y": -62.0
+          "y": -61.0
         }
       ],
       "layer": "detail",
@@ -357,12 +406,12 @@
       "size": 3.2
     },
     {
-      "id": "s18",
+      "id": "s21",
       "type": "text",
       "pts": [
         {
           "x": 70,
-          "y": -48.0
+          "y": -47.0
         }
       ],
       "layer": "detail",
@@ -370,7 +419,7 @@
       "size": 3.2
     },
     {
-      "id": "s19",
+      "id": "s22",
       "type": "text",
       "pts": [
         {
