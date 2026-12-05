@@ -30,6 +30,16 @@ Generate drawings with `scripts/cadjson.py`:
 - Round pours (stepping stones, round pads) are `circle` shapes (two bounding-box corners). In a plan,
   stair stringers and rails drawn as `height: 0` lines keep 3D from showing the stairs as a solid block.
 - Text size 5-7 at porch scale.
+- **Sloped pieces in 3D (Dec 2026):** a `polygon` may carry `zs` and `hs`, one number per point: `zs` lifts
+  that corner off the shape's `elevation`, `hs` is that corner's own thickness. That is how a rafter, a roof
+  panel or a knee brace drawn in a plan (or a roof slope seen from the side) shows as a real slope instead of
+  a block. If a point is added or removed by hand the arrays no longer match and the shape goes back to flat.
+- **`skin: true`** on roof sheets and metal trim: the 3D view draws them after what they cover, so purlins
+  don't paint through the roof.
+- **Describe each piece once, draw every view from it.** `examples/build/firewood_shed.py` defines every
+  board as a profile pushed along one axis and emits the plan, side and end from that, so all three views
+  agree, each is a whole 3D model, and each Materials list is the full takeoff. Copy it for the next framed
+  structure; the size constants sit at the top.
 
 **Where a drawing goes:**
 

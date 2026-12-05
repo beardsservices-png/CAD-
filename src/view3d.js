@@ -118,6 +118,27 @@ export class View3D {
         for (let i = 0; i < pts.length - 1; i++) {
           faces.push(this._quad(pts[i], pts[i + 1], z0, z1, color, 0.9));
         }
+      } else if (shapeClosed(s) && this._sloped(s)) {
+        // Sloped solid: `zs` lifts each corner off the shape's elevation and
+        // `hs` gives each corner its own thickness (rafters, roof panels and
+        // braces drawn in a plan, or a roof slope seen from the side).
+        const poly = this._outline(s);
+        const { lo, hi } = this._sloped(s);
+        for (let i = 0; i < poly.length; i++) {
+          const j = (i + 1) % poly.length;
+          faces.push({
+            verts: [
+              this._pt3(poly[i].x, poly[i].y, lo[i]),
+              this._pt3(poly[j].x, poly[j].y, lo[j]),
+              this._pt3(poly[j].x, poly[j].y, hi[j]),
+              this._pt3(poly[i].x, poly[i].y, hi[i]),
+            ],
+            color,
+            alpha: 1,
+          });
+        }
+        faces.push({ verts: poly.map((p, i) => this._pt3(p.x, p.y, hi[i])), color, shadeBias: 1.15, top: true });
+        faces.push({ verts: poly.map((p, i) => this._pt3(p.x, p.y, lo[i])).reverse(), color, shadeBias: 0.9 });
       } else if (shapeClosed(s)) {
         const poly = this._outline(s);
         // sides
@@ -158,6 +179,9 @@ export class View3D {
         faces[k].mat = mat;
         faces[k].z0 = z0;
         faces[k].z1 = z1;
+        // A skin (roof sheet, trim) lies on top of what it covers: sort it by its
+        // nearest corner so the purlins under it do not paint through.
+        if (s.skin) faces[k].skin = true;
         // Existing/reference geometry ghosts so new work reads against it.
         if (s.existing) {
           faces[k].color = "#94a3b8";
@@ -180,6 +204,21 @@ export class View3D {
       }
     }
     return tris;
+  }
+
+  // Per-corner base and top for a polygon carrying `zs` and/or `hs` (one number
+  // per point). Returns null for an ordinary flat-topped shape, or when the
+  // arrays no longer match the points (a point was added or deleted by hand).
+  _sloped(s) {
+    if (s.type !== "polygon" || !(Array.isArray(s.zs) || Array.isArray(s.hs))) return null;
+    const n = s.pts.length;
+    const zs = Array.isArray(s.zs) && s.zs.length === n ? s.zs : null;
+    const hs = Array.isArray(s.hs) && s.hs.length === n ? s.hs : null;
+    if (!zs && !hs) return null;
+    const z0 = shapeElevation(s), h = shapeHeight(s);
+    const lo = s.pts.map((_, i) => z0 + (zs ? Number(zs[i]) || 0 : 0));
+    const hi = lo.map((z, i) => z + (hs ? Number(hs[i]) || 0 : h));
+    return { lo, hi };
   }
 
   // Build a box (4 sides + top) for one wall segment at half-thickness `t`.
@@ -261,7 +300,8 @@ export class View3D {
         min.x = Math.min(min.x, p.x); min.y = Math.min(min.y, p.y);
         max.x = Math.max(max.x, p.x); max.y = Math.max(max.y, p.y);
       }
-      maxZ = Math.max(maxZ, shapeElevation(s) + shapeHeight(s));
+      const sl = this._sloped(s);
+      maxZ = Math.max(maxZ, sl ? Math.max(...sl.hi) : shapeElevation(s) + shapeHeight(s));
     }
     if (min.x === Infinity) return;
     const cx = (min.x + max.x) / 2, cy = (min.y + max.y) / 2;
@@ -298,7 +338,9 @@ export class View3D {
     const drawList = [];
     for (const f of faces) {
       const proj = f.verts.map((v) => this._project(v, basis, cx, cy));
-      const depth = proj.reduce((s, p) => s + p.depth, 0) / proj.length;
+      const depth = f.skin
+        ? Math.max(...proj.map((p) => p.depth))
+        : proj.reduce((s, p) => s + p.depth, 0) / proj.length;
       const e1 = sub3(f.verts[1], f.verts[0]);
       const e2 = sub3(f.verts[2], f.verts[0]);
       const n = norm3(cross3(e1, e2));
@@ -306,7 +348,8 @@ export class View3D {
       const lit = 0.58 + 0.42 * Math.pow(Math.abs(dot3(n, this.light)), 0.85);
       drawList.push({ proj, f, depth, lit });
     }
-    drawList.sort((a, b) => a.depth - b.depth); // far first
+    // far first; skins (roof sheets) after everything they cover
+    drawList.sort((a, b) => (a.f.skin ? 1 : 0) - (b.f.skin ? 1 : 0) || a.depth - b.depth);
 
     for (const d of drawList) {
       const f = d.f;

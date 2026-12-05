@@ -170,4 +170,25 @@ export const EXAMPLES = [
       "Materials — counts the trim pieces, glazing and hardware for the three units",
     ],
   },
+  {
+    id: "firewood-shed-8x4-plan",
+    file: "examples/firewood-shed-8x4-plan.json",
+    name: "Firewood Shed 8x4 — plan (overhead)",
+    blurb: "Open-sided firewood shed, 8 ft x 4 ft, loaded from both long sides. Pressure-treated on three 4x6 skids laid flat on asphalt, slatted 2x6 floor, six 4x4 posts with doubled 2x6 beams and 45 degree knee braces, five site-built 2x4 trusses at 6/12, purlins and ribbed metal. Slatted gable ends for airflow. Optional centre divider with a kindling shelf on its own layer.",
+    teaches: ["Build steps: skids and floor frame, floor, posts and braces, trusses, roof, end slats, optional divider", "3D View: the whole shed in 3D, sloped rafters and roof included", "Layers: hide OPTIONAL divider + shelf to drop it; hide the roof to see the framing"],
+  },
+  {
+    id: "firewood-shed-8x4-side",
+    file: "examples/firewood-shed-8x4-side.json",
+    name: "Firewood Shed 8x4 — side (elevation)",
+    blurb: "Open-sided firewood shed, 8 ft x 4 ft, loaded from both long sides. Pressure-treated on three 4x6 skids laid flat on asphalt, slatted 2x6 floor, six 4x4 posts with doubled 2x6 beams and 45 degree knee braces, five site-built 2x4 trusses at 6/12, purlins and ribbed metal. Slatted gable ends for airflow. Optional centre divider with a kindling shelf on its own layer.",
+    teaches: ["Elevation: the open long side with its two bays, knee braces and the roof edge", "Materials: the full takeoff (every view carries the whole shed)", "Build steps play back the same order as the plan"],
+  },
+  {
+    id: "firewood-shed-8x4-end",
+    file: "examples/firewood-shed-8x4-end.json",
+    name: "Firewood Shed 8x4 — end (elevation)",
+    blurb: "Open-sided firewood shed, 8 ft x 4 ft, loaded from both long sides. Pressure-treated on three 4x6 skids laid flat on asphalt, slatted 2x6 floor, six 4x4 posts with doubled 2x6 beams and 45 degree knee braces, five site-built 2x4 trusses at 6/12, purlins and ribbed metal. Slatted gable ends for airflow. Optional centre divider with a kindling shelf on its own layer.",
+    teaches: ["Elevation: the slatted gable end, 6/12 pitch, 12 in eave overhangs, skids on the asphalt line", "Gable slats are cut to the roof line", "3D View: the roof panels, purlins and trusses in place"],
+  },
 ];

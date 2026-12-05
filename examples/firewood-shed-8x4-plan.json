@@ -1,0 +1,4691 @@
+{
+  "version": 1,
+  "name": "Firewood Shed 8x4 — plan (overhead)",
+  "viewMode": "plan",
+  "layers": [
+    {
+      "id": "asphalt",
+      "name": "Asphalt (existing)",
+      "color": "#94a3b8",
+      "visible": true
+    },
+    {
+      "id": "frame",
+      "name": "Skids + floor frame",
+      "color": "#7c9b5b",
+      "visible": true
+    },
+    {
+      "id": "floor",
+      "name": "Floor slats",
+      "color": "#65a30d",
+      "visible": true
+    },
+    {
+      "id": "structure",
+      "name": "Posts, beams, braces",
+      "color": "#c2410c",
+      "visible": true
+    },
+    {
+      "id": "roofframe",
+      "name": "Trusses + purlins",
+      "color": "#a16207",
+      "visible": true
+    },
+    {
+      "id": "roofing",
+      "name": "Metal roof + trim",
+      "color": "#0f766e",
+      "visible": true
+    },
+    {
+      "id": "endwalls",
+      "name": "End slats",
+      "color": "#9a3412",
+      "visible": true
+    },
+    {
+      "id": "optional",
+      "name": "OPTIONAL divider + shelf",
+      "color": "#7c3aed",
+      "visible": true
+    },
+    {
+      "id": "detail",
+      "name": "Notes",
+      "color": "#334155",
+      "visible": true
+    },
+    {
+      "id": "dims",
+      "name": "Dimensions",
+      "color": "#6d28d9",
+      "visible": true
+    }
+  ],
+  "activeLayer": "structure",
+  "shapes": [
+    {
+      "id": "s1",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 96,
+          "y": 5.5
+        }
+      ],
+      "elevation": 0,
+      "height": 3.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "4×6 skid, laid flat, ground-contact PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s2",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 21.25
+        },
+        {
+          "x": 96,
+          "y": 26.75
+        }
+      ],
+      "elevation": 0,
+      "height": 3.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "4×6 skid, laid flat, ground-contact PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s3",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 42.5
+        },
+        {
+          "x": 96,
+          "y": 48.0
+        }
+      ],
+      "elevation": 0,
+      "height": 3.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "4×6 skid, laid flat, ground-contact PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s4",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 96,
+          "y": 1.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 rim, ground-contact PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s5",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 46.5
+        },
+        {
+          "x": 96,
+          "y": 48.0
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 rim, ground-contact PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s6",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 1.5
+        },
+        {
+          "x": 5.0,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s7",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 17.25,
+          "y": 1.5
+        },
+        {
+          "x": 18.75,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s8",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 31.0,
+          "y": 1.5
+        },
+        {
+          "x": 32.5,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s9",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 44.75,
+          "y": 1.5
+        },
+        {
+          "x": 46.25,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s10",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 1.5
+        },
+        {
+          "x": 51.25,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s11",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 63.5,
+          "y": 1.5
+        },
+        {
+          "x": 65.0,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s12",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 77.25,
+          "y": 1.5
+        },
+        {
+          "x": 78.75,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s13",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 91.0,
+          "y": 1.5
+        },
+        {
+          "x": 92.5,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "frame",
+      "step": 1,
+      "label": "2×6 floor joist, ground-contact PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s14",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 0.0
+        },
+        {
+          "x": 46.25,
+          "y": 5.5
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, cut between posts, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s15",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 0.0
+        },
+        {
+          "x": 92.5,
+          "y": 5.5
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, cut between posts, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s16",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 6.071
+        },
+        {
+          "x": 96,
+          "y": 11.571
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s17",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 12.143
+        },
+        {
+          "x": 96,
+          "y": 17.643
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s18",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 18.214
+        },
+        {
+          "x": 96,
+          "y": 23.714
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s19",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 24.286
+        },
+        {
+          "x": 96,
+          "y": 29.786
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s20",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 30.357
+        },
+        {
+          "x": 96,
+          "y": 35.857
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s21",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 36.429
+        },
+        {
+          "x": 96,
+          "y": 41.929
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s22",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 42.5
+        },
+        {
+          "x": 46.25,
+          "y": 48.0
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, cut between posts, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s23",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 42.5
+        },
+        {
+          "x": 92.5,
+          "y": 48.0
+        }
+      ],
+      "elevation": 9.0,
+      "height": 1.5,
+      "layer": "floor",
+      "step": 2,
+      "label": "2×6 floor slat, cut between posts, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s24",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 1.5
+        },
+        {
+          "x": 3.5,
+          "y": 5.0
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s25",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 43.0
+        },
+        {
+          "x": 3.5,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s26",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 46.25,
+          "y": 1.5
+        },
+        {
+          "x": 49.75,
+          "y": 5.0
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s27",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 46.25,
+          "y": 43.0
+        },
+        {
+          "x": 49.75,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s28",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 92.5,
+          "y": 1.5
+        },
+        {
+          "x": 96.0,
+          "y": 5.0
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s29",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 92.5,
+          "y": 43.0
+        },
+        {
+          "x": 96.0,
+          "y": 46.5
+        }
+      ],
+      "elevation": 3.5,
+      "height": 74.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "4×4 post, PT — 74-1/2 in (from 8 ft)",
+      "material": "pt",
+      "fill": "solid"
+    },
+    {
+      "id": "s30",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 0.0
+        },
+        {
+          "x": 96,
+          "y": 1.5
+        }
+      ],
+      "elevation": 72.5,
+      "height": 5.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "2×6 beam board (doubled beam), PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s31",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 5.0
+        },
+        {
+          "x": 96,
+          "y": 6.5
+        }
+      ],
+      "elevation": 72.5,
+      "height": 5.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "2×6 beam board (doubled beam), PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s32",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 41.5
+        },
+        {
+          "x": 96,
+          "y": 43.0
+        }
+      ],
+      "elevation": 72.5,
+      "height": 5.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "2×6 beam board (doubled beam), PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s33",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 0,
+          "y": 46.5
+        },
+        {
+          "x": 96,
+          "y": 48.0
+        }
+      ],
+      "elevation": 72.5,
+      "height": 5.5,
+      "layer": "structure",
+      "step": 3,
+      "label": "2×6 beam board (doubled beam), PT — 8 ft",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s34",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 2.5
+        },
+        {
+          "x": 16.55,
+          "y": 2.5
+        },
+        {
+          "x": 21.5,
+          "y": 2.5
+        },
+        {
+          "x": 21.5,
+          "y": 4.0
+        },
+        {
+          "x": 16.55,
+          "y": 4.0
+        },
+        {
+          "x": 3.5,
+          "y": 4.0
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        0.0,
+        13.05,
+        18.0,
+        18.0,
+        13.05,
+        0.0
+      ],
+      "hs": [
+        4.95,
+        4.95,
+        0.0,
+        0.0,
+        4.95,
+        4.95
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s35",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 2.5
+        },
+        {
+          "x": 62.8,
+          "y": 2.5
+        },
+        {
+          "x": 67.75,
+          "y": 2.5
+        },
+        {
+          "x": 67.75,
+          "y": 4.0
+        },
+        {
+          "x": 62.8,
+          "y": 4.0
+        },
+        {
+          "x": 49.75,
+          "y": 4.0
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        0.0,
+        13.05,
+        18.0,
+        18.0,
+        13.05,
+        0.0
+      ],
+      "hs": [
+        4.95,
+        4.95,
+        0.0,
+        0.0,
+        4.95,
+        4.95
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s36",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 28.25,
+          "y": 2.5
+        },
+        {
+          "x": 33.2,
+          "y": 2.5
+        },
+        {
+          "x": 46.25,
+          "y": 2.5
+        },
+        {
+          "x": 46.25,
+          "y": 4.0
+        },
+        {
+          "x": 33.2,
+          "y": 4.0
+        },
+        {
+          "x": 28.25,
+          "y": 4.0
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        18.0,
+        13.05,
+        0.0,
+        0.0,
+        13.05,
+        18.0
+      ],
+      "hs": [
+        0.0,
+        4.95,
+        4.95,
+        4.95,
+        4.95,
+        0.0
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s37",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 74.5,
+          "y": 2.5
+        },
+        {
+          "x": 79.45,
+          "y": 2.5
+        },
+        {
+          "x": 92.5,
+          "y": 2.5
+        },
+        {
+          "x": 92.5,
+          "y": 4.0
+        },
+        {
+          "x": 79.45,
+          "y": 4.0
+        },
+        {
+          "x": 74.5,
+          "y": 4.0
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        18.0,
+        13.05,
+        0.0,
+        0.0,
+        13.05,
+        18.0
+      ],
+      "hs": [
+        0.0,
+        4.95,
+        4.95,
+        4.95,
+        4.95,
+        0.0
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s38",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 44.0
+        },
+        {
+          "x": 16.55,
+          "y": 44.0
+        },
+        {
+          "x": 21.5,
+          "y": 44.0
+        },
+        {
+          "x": 21.5,
+          "y": 45.5
+        },
+        {
+          "x": 16.55,
+          "y": 45.5
+        },
+        {
+          "x": 3.5,
+          "y": 45.5
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        0.0,
+        13.05,
+        18.0,
+        18.0,
+        13.05,
+        0.0
+      ],
+      "hs": [
+        4.95,
+        4.95,
+        0.0,
+        0.0,
+        4.95,
+        4.95
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s39",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 44.0
+        },
+        {
+          "x": 62.8,
+          "y": 44.0
+        },
+        {
+          "x": 67.75,
+          "y": 44.0
+        },
+        {
+          "x": 67.75,
+          "y": 45.5
+        },
+        {
+          "x": 62.8,
+          "y": 45.5
+        },
+        {
+          "x": 49.75,
+          "y": 45.5
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        0.0,
+        13.05,
+        18.0,
+        18.0,
+        13.05,
+        0.0
+      ],
+      "hs": [
+        4.95,
+        4.95,
+        0.0,
+        0.0,
+        4.95,
+        4.95
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s40",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 28.25,
+          "y": 44.0
+        },
+        {
+          "x": 33.2,
+          "y": 44.0
+        },
+        {
+          "x": 46.25,
+          "y": 44.0
+        },
+        {
+          "x": 46.25,
+          "y": 45.5
+        },
+        {
+          "x": 33.2,
+          "y": 45.5
+        },
+        {
+          "x": 28.25,
+          "y": 45.5
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        18.0,
+        13.05,
+        0.0,
+        0.0,
+        13.05,
+        18.0
+      ],
+      "hs": [
+        0.0,
+        4.95,
+        4.95,
+        4.95,
+        4.95,
+        0.0
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s41",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 74.5,
+          "y": 44.0
+        },
+        {
+          "x": 79.45,
+          "y": 44.0
+        },
+        {
+          "x": 92.5,
+          "y": 44.0
+        },
+        {
+          "x": 92.5,
+          "y": 45.5
+        },
+        {
+          "x": 79.45,
+          "y": 45.5
+        },
+        {
+          "x": 74.5,
+          "y": 45.5
+        }
+      ],
+      "closed": true,
+      "elevation": 54.5,
+      "height": 4.95,
+      "zs": [
+        18.0,
+        13.05,
+        0.0,
+        0.0,
+        13.05,
+        18.0
+      ],
+      "hs": [
+        0.0,
+        4.95,
+        4.95,
+        4.95,
+        4.95,
+        0.0
+      ],
+      "layer": "structure",
+      "step": 3,
+      "label": "2×4 knee brace, 45°, PT — 25-1/2 in long point",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s42",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 0,
+          "y": -12
+        },
+        {
+          "x": 0,
+          "y": 24.0
+        },
+        {
+          "x": 1.5,
+          "y": 24.0
+        },
+        {
+          "x": 1.5,
+          "y": -12
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        0.0,
+        18.0,
+        18.0,
+        0.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s43",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 0,
+          "y": 24.0
+        },
+        {
+          "x": 0,
+          "y": 60
+        },
+        {
+          "x": 1.5,
+          "y": 60
+        },
+        {
+          "x": 1.5,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        18.0,
+        0.0,
+        0.0,
+        18.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s44",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 1.5,
+          "y": 0
+        },
+        {
+          "x": 1.5,
+          "y": 1.424
+        },
+        {
+          "x": 1.5,
+          "y": 46.576
+        },
+        {
+          "x": 1.5,
+          "y": 48
+        },
+        {
+          "x": 3.0,
+          "y": 48
+        },
+        {
+          "x": 3.0,
+          "y": 46.576
+        },
+        {
+          "x": 3.0,
+          "y": 1.424
+        },
+        {
+          "x": 3.0,
+          "y": 0
+        }
+      ],
+      "closed": true,
+      "elevation": 78.0,
+      "height": 3.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        2.788,
+        3.5,
+        3.5,
+        2.788,
+        2.788,
+        3.5,
+        3.5,
+        2.788
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 bottom tie at beam level, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s45",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 1.5,
+          "y": 15.0
+        },
+        {
+          "x": 1.5,
+          "y": 24.0
+        },
+        {
+          "x": 1.5,
+          "y": 33.0
+        },
+        {
+          "x": 2.0,
+          "y": 33.0
+        },
+        {
+          "x": 2.0,
+          "y": 24.0
+        },
+        {
+          "x": 2.0,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s46",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 23.25,
+          "y": -12
+        },
+        {
+          "x": 23.25,
+          "y": 24.0
+        },
+        {
+          "x": 24.75,
+          "y": 24.0
+        },
+        {
+          "x": 24.75,
+          "y": -12
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        0.0,
+        18.0,
+        18.0,
+        0.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s47",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 23.25,
+          "y": 24.0
+        },
+        {
+          "x": 23.25,
+          "y": 60
+        },
+        {
+          "x": 24.75,
+          "y": 60
+        },
+        {
+          "x": 24.75,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        18.0,
+        0.0,
+        0.0,
+        18.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s48",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 24.75,
+          "y": 0
+        },
+        {
+          "x": 24.75,
+          "y": 1.424
+        },
+        {
+          "x": 24.75,
+          "y": 46.576
+        },
+        {
+          "x": 24.75,
+          "y": 48
+        },
+        {
+          "x": 26.25,
+          "y": 48
+        },
+        {
+          "x": 26.25,
+          "y": 46.576
+        },
+        {
+          "x": 26.25,
+          "y": 1.424
+        },
+        {
+          "x": 26.25,
+          "y": 0
+        }
+      ],
+      "closed": true,
+      "elevation": 78.0,
+      "height": 3.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        2.788,
+        3.5,
+        3.5,
+        2.788,
+        2.788,
+        3.5,
+        3.5,
+        2.788
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 bottom tie at beam level, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s49",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 22.75,
+          "y": 15.0
+        },
+        {
+          "x": 22.75,
+          "y": 24.0
+        },
+        {
+          "x": 22.75,
+          "y": 33.0
+        },
+        {
+          "x": 23.25,
+          "y": 33.0
+        },
+        {
+          "x": 23.25,
+          "y": 24.0
+        },
+        {
+          "x": 23.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s50",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 24.75,
+          "y": 15.0
+        },
+        {
+          "x": 24.75,
+          "y": 24.0
+        },
+        {
+          "x": 24.75,
+          "y": 33.0
+        },
+        {
+          "x": 25.25,
+          "y": 33.0
+        },
+        {
+          "x": 25.25,
+          "y": 24.0
+        },
+        {
+          "x": 25.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s51",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 47.25,
+          "y": -12
+        },
+        {
+          "x": 47.25,
+          "y": 24.0
+        },
+        {
+          "x": 48.75,
+          "y": 24.0
+        },
+        {
+          "x": 48.75,
+          "y": -12
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        0.0,
+        18.0,
+        18.0,
+        0.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s52",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 47.25,
+          "y": 24.0
+        },
+        {
+          "x": 47.25,
+          "y": 60
+        },
+        {
+          "x": 48.75,
+          "y": 60
+        },
+        {
+          "x": 48.75,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        18.0,
+        0.0,
+        0.0,
+        18.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s53",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 48.75,
+          "y": 0
+        },
+        {
+          "x": 48.75,
+          "y": 1.424
+        },
+        {
+          "x": 48.75,
+          "y": 46.576
+        },
+        {
+          "x": 48.75,
+          "y": 48
+        },
+        {
+          "x": 50.25,
+          "y": 48
+        },
+        {
+          "x": 50.25,
+          "y": 46.576
+        },
+        {
+          "x": 50.25,
+          "y": 1.424
+        },
+        {
+          "x": 50.25,
+          "y": 0
+        }
+      ],
+      "closed": true,
+      "elevation": 78.0,
+      "height": 3.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        2.788,
+        3.5,
+        3.5,
+        2.788,
+        2.788,
+        3.5,
+        3.5,
+        2.788
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 bottom tie at beam level, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s54",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 46.75,
+          "y": 15.0
+        },
+        {
+          "x": 46.75,
+          "y": 24.0
+        },
+        {
+          "x": 46.75,
+          "y": 33.0
+        },
+        {
+          "x": 47.25,
+          "y": 33.0
+        },
+        {
+          "x": 47.25,
+          "y": 24.0
+        },
+        {
+          "x": 47.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s55",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 48.75,
+          "y": 15.0
+        },
+        {
+          "x": 48.75,
+          "y": 24.0
+        },
+        {
+          "x": 48.75,
+          "y": 33.0
+        },
+        {
+          "x": 49.25,
+          "y": 33.0
+        },
+        {
+          "x": 49.25,
+          "y": 24.0
+        },
+        {
+          "x": 49.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s56",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 71.25,
+          "y": -12
+        },
+        {
+          "x": 71.25,
+          "y": 24.0
+        },
+        {
+          "x": 72.75,
+          "y": 24.0
+        },
+        {
+          "x": 72.75,
+          "y": -12
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        0.0,
+        18.0,
+        18.0,
+        0.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s57",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 71.25,
+          "y": 24.0
+        },
+        {
+          "x": 71.25,
+          "y": 60
+        },
+        {
+          "x": 72.75,
+          "y": 60
+        },
+        {
+          "x": 72.75,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        18.0,
+        0.0,
+        0.0,
+        18.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s58",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 72.75,
+          "y": 0
+        },
+        {
+          "x": 72.75,
+          "y": 1.424
+        },
+        {
+          "x": 72.75,
+          "y": 46.576
+        },
+        {
+          "x": 72.75,
+          "y": 48
+        },
+        {
+          "x": 74.25,
+          "y": 48
+        },
+        {
+          "x": 74.25,
+          "y": 46.576
+        },
+        {
+          "x": 74.25,
+          "y": 1.424
+        },
+        {
+          "x": 74.25,
+          "y": 0
+        }
+      ],
+      "closed": true,
+      "elevation": 78.0,
+      "height": 3.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        2.788,
+        3.5,
+        3.5,
+        2.788,
+        2.788,
+        3.5,
+        3.5,
+        2.788
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 bottom tie at beam level, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s59",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 70.75,
+          "y": 15.0
+        },
+        {
+          "x": 70.75,
+          "y": 24.0
+        },
+        {
+          "x": 70.75,
+          "y": 33.0
+        },
+        {
+          "x": 71.25,
+          "y": 33.0
+        },
+        {
+          "x": 71.25,
+          "y": 24.0
+        },
+        {
+          "x": 71.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s60",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 72.75,
+          "y": 15.0
+        },
+        {
+          "x": 72.75,
+          "y": 24.0
+        },
+        {
+          "x": 72.75,
+          "y": 33.0
+        },
+        {
+          "x": 73.25,
+          "y": 33.0
+        },
+        {
+          "x": 73.25,
+          "y": 24.0
+        },
+        {
+          "x": 73.25,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s61",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 94.5,
+          "y": -12
+        },
+        {
+          "x": 94.5,
+          "y": 24.0
+        },
+        {
+          "x": 96.0,
+          "y": 24.0
+        },
+        {
+          "x": 96.0,
+          "y": -12
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        0.0,
+        18.0,
+        18.0,
+        0.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s62",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 94.5,
+          "y": 24.0
+        },
+        {
+          "x": 94.5,
+          "y": 60
+        },
+        {
+          "x": 96.0,
+          "y": 60
+        },
+        {
+          "x": 96.0,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 70.875,
+      "height": 3.913,
+      "zs": [
+        18.0,
+        0.0,
+        0.0,
+        18.0
+      ],
+      "hs": [
+        3.913,
+        3.913,
+        3.913,
+        3.913
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 rafter, PT — 40-1/4 in, 6/12, bird's-mouth on beam",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s63",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 93.0,
+          "y": 0
+        },
+        {
+          "x": 93.0,
+          "y": 1.424
+        },
+        {
+          "x": 93.0,
+          "y": 46.576
+        },
+        {
+          "x": 93.0,
+          "y": 48
+        },
+        {
+          "x": 94.5,
+          "y": 48
+        },
+        {
+          "x": 94.5,
+          "y": 46.576
+        },
+        {
+          "x": 94.5,
+          "y": 1.424
+        },
+        {
+          "x": 94.5,
+          "y": 0
+        }
+      ],
+      "closed": true,
+      "elevation": 78.0,
+      "height": 3.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        2.788,
+        3.5,
+        3.5,
+        2.788,
+        2.788,
+        3.5,
+        3.5,
+        2.788
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 bottom tie at beam level, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s64",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 94.0,
+          "y": 15.0
+        },
+        {
+          "x": 94.0,
+          "y": 24.0
+        },
+        {
+          "x": 94.0,
+          "y": 33.0
+        },
+        {
+          "x": 94.5,
+          "y": 33.0
+        },
+        {
+          "x": 94.5,
+          "y": 24.0
+        },
+        {
+          "x": 94.5,
+          "y": 15.0
+        }
+      ],
+      "closed": true,
+      "elevation": 83.288,
+      "height": 9.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        5.0,
+        9.5,
+        5.0,
+        5.0,
+        9.5,
+        5.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "1/2 in plywood gusset at peak",
+      "material": "ply",
+      "fill": "light"
+    },
+    {
+      "id": "s65",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": -12.671
+        },
+        {
+          "x": -6,
+          "y": -12
+        },
+        {
+          "x": -6,
+          "y": -9.54
+        },
+        {
+          "x": -6,
+          "y": -8.87
+        },
+        {
+          "x": 102,
+          "y": -8.87
+        },
+        {
+          "x": 102,
+          "y": -9.54
+        },
+        {
+          "x": 102,
+          "y": -12
+        },
+        {
+          "x": 102,
+          "y": -12.671
+        }
+      ],
+      "closed": true,
+      "elevation": 74.788,
+      "height": 1.677,
+      "zs": [
+        1.342,
+        0.0,
+        1.23,
+        1.565,
+        1.565,
+        1.23,
+        0.0,
+        1.342
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s66",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 56.87
+        },
+        {
+          "x": -6,
+          "y": 57.54
+        },
+        {
+          "x": -6,
+          "y": 60
+        },
+        {
+          "x": -6,
+          "y": 60.671
+        },
+        {
+          "x": 102,
+          "y": 60.671
+        },
+        {
+          "x": 102,
+          "y": 60
+        },
+        {
+          "x": 102,
+          "y": 57.54
+        },
+        {
+          "x": 102,
+          "y": 56.87
+        }
+      ],
+      "closed": true,
+      "elevation": 74.788,
+      "height": 1.677,
+      "zs": [
+        1.565,
+        1.23,
+        0.0,
+        1.342,
+        1.342,
+        0.0,
+        1.23,
+        1.565
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s67",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 3.764
+        },
+        {
+          "x": -6,
+          "y": 4.435
+        },
+        {
+          "x": -6,
+          "y": 6.894
+        },
+        {
+          "x": -6,
+          "y": 7.565
+        },
+        {
+          "x": 102,
+          "y": 7.565
+        },
+        {
+          "x": 102,
+          "y": 6.894
+        },
+        {
+          "x": 102,
+          "y": 4.435
+        },
+        {
+          "x": 102,
+          "y": 3.764
+        }
+      ],
+      "closed": true,
+      "elevation": 83.005,
+      "height": 1.677,
+      "zs": [
+        1.342,
+        0.0,
+        1.23,
+        1.565,
+        1.565,
+        1.23,
+        0.0,
+        1.342
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s68",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 40.435
+        },
+        {
+          "x": -6,
+          "y": 41.106
+        },
+        {
+          "x": -6,
+          "y": 43.565
+        },
+        {
+          "x": -6,
+          "y": 44.236
+        },
+        {
+          "x": 102,
+          "y": 44.236
+        },
+        {
+          "x": 102,
+          "y": 43.565
+        },
+        {
+          "x": 102,
+          "y": 41.106
+        },
+        {
+          "x": 102,
+          "y": 40.435
+        }
+      ],
+      "closed": true,
+      "elevation": 83.005,
+      "height": 1.677,
+      "zs": [
+        1.565,
+        1.23,
+        0.0,
+        1.342,
+        1.342,
+        0.0,
+        1.23,
+        1.565
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s69",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 20.199
+        },
+        {
+          "x": -6,
+          "y": 20.87
+        },
+        {
+          "x": -6,
+          "y": 23.329
+        },
+        {
+          "x": -6,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": 23.329
+        },
+        {
+          "x": 102,
+          "y": 20.87
+        },
+        {
+          "x": 102,
+          "y": 20.199
+        }
+      ],
+      "closed": true,
+      "elevation": 91.223,
+      "height": 1.677,
+      "zs": [
+        1.342,
+        0.0,
+        1.23,
+        1.565,
+        1.565,
+        1.23,
+        0.0,
+        1.342
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s70",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 24.0
+        },
+        {
+          "x": -6,
+          "y": 24.671
+        },
+        {
+          "x": -6,
+          "y": 27.13
+        },
+        {
+          "x": -6,
+          "y": 27.801
+        },
+        {
+          "x": 102,
+          "y": 27.801
+        },
+        {
+          "x": 102,
+          "y": 27.13
+        },
+        {
+          "x": 102,
+          "y": 24.671
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 91.223,
+      "height": 1.677,
+      "zs": [
+        1.565,
+        1.23,
+        0.0,
+        1.342,
+        1.342,
+        0.0,
+        1.23,
+        1.565
+      ],
+      "hs": [
+        0.0,
+        1.677,
+        1.677,
+        0.0,
+        0.0,
+        1.677,
+        1.677,
+        0.0
+      ],
+      "layer": "roofframe",
+      "step": 4,
+      "label": "2×4 purlin, laid flat, PT — 108 in (from 10 ft)",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s71",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": -13
+        },
+        {
+          "x": -6,
+          "y": 24.0
+        },
+        {
+          "x": 30,
+          "y": 24.0
+        },
+        {
+          "x": 30,
+          "y": -13
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        0.0,
+        18.5,
+        18.5,
+        0.0
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s72",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 30,
+          "y": -13
+        },
+        {
+          "x": 30,
+          "y": 24.0
+        },
+        {
+          "x": 66,
+          "y": 24.0
+        },
+        {
+          "x": 66,
+          "y": -13
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        0.0,
+        18.5,
+        18.5,
+        0.0
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s73",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 66,
+          "y": -13
+        },
+        {
+          "x": 66,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": -13
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        0.0,
+        18.5,
+        18.5,
+        0.0
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s74",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -6,
+          "y": -13.4
+        },
+        {
+          "x": 102,
+          "y": -13
+        }
+      ],
+      "elevation": 73.965,
+      "height": 2.0,
+      "layer": "roofing",
+      "step": 5,
+      "label": "Drip edge — 108 in (from 10 ft)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s75",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6.75,
+          "y": -13
+        },
+        {
+          "x": -6.75,
+          "y": 24.0
+        },
+        {
+          "x": -6.0,
+          "y": 24.0
+        },
+        {
+          "x": -6.0,
+          "y": -13
+        }
+      ],
+      "closed": true,
+      "elevation": 74.288,
+      "height": 3.016,
+      "zs": [
+        0.0,
+        18.5,
+        18.5,
+        0.0
+      ],
+      "hs": [
+        3.016,
+        3.016,
+        3.016,
+        3.016
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "Rake trim — 41-3/8 in (two from one 10 ft piece)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s76",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 102,
+          "y": -13
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        },
+        {
+          "x": 102.75,
+          "y": 24.0
+        },
+        {
+          "x": 102.75,
+          "y": -13
+        }
+      ],
+      "closed": true,
+      "elevation": 74.288,
+      "height": 3.016,
+      "zs": [
+        0.0,
+        18.5,
+        18.5,
+        0.0
+      ],
+      "hs": [
+        3.016,
+        3.016,
+        3.016,
+        3.016
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "Rake trim — 41-3/8 in (two from one 10 ft piece)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s77",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 24.0
+        },
+        {
+          "x": -6,
+          "y": 61
+        },
+        {
+          "x": 30,
+          "y": 61
+        },
+        {
+          "x": 30,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        18.5,
+        0.0,
+        0.0,
+        18.5
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s78",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 30,
+          "y": 24.0
+        },
+        {
+          "x": 30,
+          "y": 61
+        },
+        {
+          "x": 66,
+          "y": 61
+        },
+        {
+          "x": 66,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        18.5,
+        0.0,
+        0.0,
+        18.5
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s79",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 66,
+          "y": 24.0
+        },
+        {
+          "x": 66,
+          "y": 61
+        },
+        {
+          "x": 102,
+          "y": 61
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 75.965,
+      "height": 0.839,
+      "zs": [
+        18.5,
+        0.0,
+        0.0,
+        18.5
+      ],
+      "hs": [
+        0.839,
+        0.839,
+        0.839,
+        0.839
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "29-ga ribbed metal panel, 3 ft wide — 41-3/8 in (8 ft panel cut in half)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s80",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -6,
+          "y": 61
+        },
+        {
+          "x": 102,
+          "y": 61.4
+        }
+      ],
+      "elevation": 73.965,
+      "height": 2.0,
+      "layer": "roofing",
+      "step": 5,
+      "label": "Drip edge — 108 in (from 10 ft)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s81",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6.75,
+          "y": 24.0
+        },
+        {
+          "x": -6.75,
+          "y": 61
+        },
+        {
+          "x": -6.0,
+          "y": 61
+        },
+        {
+          "x": -6.0,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 74.288,
+      "height": 3.016,
+      "zs": [
+        18.5,
+        0.0,
+        0.0,
+        18.5
+      ],
+      "hs": [
+        3.016,
+        3.016,
+        3.016,
+        3.016
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "Rake trim — 41-3/8 in (two from one 10 ft piece)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s82",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 102,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": 61
+        },
+        {
+          "x": 102.75,
+          "y": 61
+        },
+        {
+          "x": 102.75,
+          "y": 24.0
+        }
+      ],
+      "closed": true,
+      "elevation": 74.288,
+      "height": 3.016,
+      "zs": [
+        18.5,
+        0.0,
+        0.0,
+        18.5
+      ],
+      "hs": [
+        3.016,
+        3.016,
+        3.016,
+        3.016
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "Rake trim — 41-3/8 in (two from one 10 ft piece)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s83",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -6,
+          "y": 18.0
+        },
+        {
+          "x": -6,
+          "y": 24.0
+        },
+        {
+          "x": -6,
+          "y": 30.0
+        },
+        {
+          "x": 102,
+          "y": 30.0
+        },
+        {
+          "x": 102,
+          "y": 24.0
+        },
+        {
+          "x": 102,
+          "y": 18.0
+        }
+      ],
+      "closed": true,
+      "elevation": 92.304,
+      "height": 4.2,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        0.6,
+        4.2,
+        0.6,
+        0.6,
+        4.2,
+        0.6
+      ],
+      "layer": "roofing",
+      "step": 5,
+      "label": "Ridge cap — 108 in (from 10 ft)",
+      "material": "metal",
+      "fill": "light",
+      "skin": true
+    },
+    {
+      "id": "s84",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s85",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 3.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s86",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 10.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s87",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 10.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s88",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 16.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s89",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 16.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s90",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 23.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s91",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 23.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s92",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 29.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s93",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 29.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s94",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 36.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s95",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 36.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s96",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 42.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s97",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 42.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s98",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 49.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s99",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 49.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s100",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 55.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s101",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 55.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s102",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 62.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s103",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 62.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s104",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 68.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s105",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 68.5,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s106",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 0
+        },
+        {
+          "x": 0.0,
+          "y": 48
+        }
+      ],
+      "elevation": 75.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s107",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 96,
+          "y": 0
+        },
+        {
+          "x": 97.0,
+          "y": 48
+        }
+      ],
+      "elevation": 75.0,
+      "height": 5.5,
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 end slat, PT — 48 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s108",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 1.424
+        },
+        {
+          "x": -1.0,
+          "y": 12.424
+        },
+        {
+          "x": -1.0,
+          "y": 35.576
+        },
+        {
+          "x": -1.0,
+          "y": 46.576
+        },
+        {
+          "x": 0.0,
+          "y": 46.576
+        },
+        {
+          "x": 0.0,
+          "y": 35.576
+        },
+        {
+          "x": 0.0,
+          "y": 12.424
+        },
+        {
+          "x": 0.0,
+          "y": 1.424
+        }
+      ],
+      "closed": true,
+      "elevation": 81.5,
+      "height": 5.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        0.0,
+        5.5,
+        5.5,
+        0.0,
+        0.0,
+        5.5,
+        5.5,
+        0.0
+      ],
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 gable slat, cut to roof line, PT — 45-1/8 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s109",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 96,
+          "y": 1.424
+        },
+        {
+          "x": 96,
+          "y": 12.424
+        },
+        {
+          "x": 96,
+          "y": 35.576
+        },
+        {
+          "x": 96,
+          "y": 46.576
+        },
+        {
+          "x": 97.0,
+          "y": 46.576
+        },
+        {
+          "x": 97.0,
+          "y": 35.576
+        },
+        {
+          "x": 97.0,
+          "y": 12.424
+        },
+        {
+          "x": 97.0,
+          "y": 1.424
+        }
+      ],
+      "closed": true,
+      "elevation": 81.5,
+      "height": 5.5,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        0.0,
+        5.5,
+        5.5,
+        0.0,
+        0.0,
+        5.5,
+        5.5,
+        0.0
+      ],
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 gable slat, cut to roof line, PT — 45-1/8 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s110",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": -1.0,
+          "y": 14.424
+        },
+        {
+          "x": -1.0,
+          "y": 24.0
+        },
+        {
+          "x": -1.0,
+          "y": 33.576
+        },
+        {
+          "x": 0.0,
+          "y": 33.576
+        },
+        {
+          "x": 0.0,
+          "y": 24.0
+        },
+        {
+          "x": 0.0,
+          "y": 14.424
+        }
+      ],
+      "closed": true,
+      "elevation": 88.0,
+      "height": 4.788,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        0.0,
+        4.788,
+        0.0,
+        0.0,
+        4.788,
+        0.0
+      ],
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 gable slat, cut to roof line, PT — 19-1/8 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s111",
+      "type": "polygon",
+      "pts": [
+        {
+          "x": 96,
+          "y": 14.424
+        },
+        {
+          "x": 96,
+          "y": 24.0
+        },
+        {
+          "x": 96,
+          "y": 33.576
+        },
+        {
+          "x": 97.0,
+          "y": 33.576
+        },
+        {
+          "x": 97.0,
+          "y": 24.0
+        },
+        {
+          "x": 97.0,
+          "y": 14.424
+        }
+      ],
+      "closed": true,
+      "elevation": 88.0,
+      "height": 4.788,
+      "zs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hs": [
+        0.0,
+        4.788,
+        0.0,
+        0.0,
+        4.788,
+        0.0
+      ],
+      "layer": "endwalls",
+      "step": 6,
+      "label": "5/4×6 gable slat, cut to roof line, PT — 19-1/8 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s112",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 46.25,
+          "y": 5.0
+        },
+        {
+          "x": 49.75,
+          "y": 6.5
+        }
+      ],
+      "elevation": 10.5,
+      "height": 62.0,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×4 divider cleat, PT — 62 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s113",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 46.25,
+          "y": 41.5
+        },
+        {
+          "x": 49.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 10.5,
+      "height": 62.0,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×4 divider cleat, PT — 62 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s114",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 10.5,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s115",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 17.0,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s116",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 23.5,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s117",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 30.0,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s118",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 36.5,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s119",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 43.0,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s120",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 49.5,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s121",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 56.0,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s122",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 49.75,
+          "y": 5.0
+        },
+        {
+          "x": 50.75,
+          "y": 43.0
+        }
+      ],
+      "elevation": 62.5,
+      "height": 5.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 5/4×6 divider slat, PT — 38 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s123",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 1.5
+        },
+        {
+          "x": 5.0,
+          "y": 46.5
+        }
+      ],
+      "elevation": 35.5,
+      "height": 3.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×4 shelf ledger, PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s124",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 44.75,
+          "y": 1.5
+        },
+        {
+          "x": 46.25,
+          "y": 46.5
+        }
+      ],
+      "elevation": 35.5,
+      "height": 3.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×4 shelf ledger, PT — 45 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s125",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 1.5
+        },
+        {
+          "x": 46.25,
+          "y": 7.0
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s126",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 8.083
+        },
+        {
+          "x": 46.25,
+          "y": 13.583
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s127",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 14.667
+        },
+        {
+          "x": 46.25,
+          "y": 20.167
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s128",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 21.25
+        },
+        {
+          "x": 46.25,
+          "y": 26.75
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s129",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 27.833
+        },
+        {
+          "x": 46.25,
+          "y": 33.333
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s130",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 34.417
+        },
+        {
+          "x": 46.25,
+          "y": 39.917
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s131",
+      "type": "rect",
+      "pts": [
+        {
+          "x": 3.5,
+          "y": 41.0
+        },
+        {
+          "x": 46.25,
+          "y": 46.5
+        }
+      ],
+      "elevation": 39.0,
+      "height": 1.5,
+      "layer": "optional",
+      "step": 7,
+      "label": "OPTIONAL 2×6 kindling shelf board, PT — 42-3/4 in",
+      "material": "pt",
+      "fill": "light"
+    },
+    {
+      "id": "s132",
+      "type": "rect",
+      "pts": [
+        {
+          "x": -30,
+          "y": -30
+        },
+        {
+          "x": 126,
+          "y": 78
+        }
+      ],
+      "layer": "asphalt",
+      "existing": true,
+      "material": "concrete",
+      "fill": "light",
+      "elevation": -0.5,
+      "height": 0.5,
+      "label": "Asphalt (existing)",
+      "locked": true
+    },
+    {
+      "id": "s133",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 0,
+          "y": 88
+        },
+        {
+          "x": 96,
+          "y": 88
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s134",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": 136,
+          "y": 0
+        },
+        {
+          "x": 136,
+          "y": 48
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s135",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": -6,
+          "y": -46
+        },
+        {
+          "x": 102,
+          "y": -46
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s136",
+      "type": "dimension",
+      "pts": [
+        {
+          "x": -44,
+          "y": -12
+        },
+        {
+          "x": -44,
+          "y": 60
+        }
+      ],
+      "layer": "dims"
+    },
+    {
+      "id": "s137",
+      "type": "text",
+      "pts": [
+        {
+          "x": 100,
+          "y": 78
+        }
+      ],
+      "layer": "detail",
+      "text": "FRONT (open)",
+      "size": 6
+    },
+    {
+      "id": "s138",
+      "type": "text",
+      "pts": [
+        {
+          "x": 100,
+          "y": -20
+        }
+      ],
+      "layer": "detail",
+      "text": "BACK (open)",
+      "size": 6
+    },
+    {
+      "id": "s139",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 98
+        }
+      ],
+      "layer": "detail",
+      "text": "Frame 8 ft × 4 ft · roof 9 ft × 6 ft",
+      "size": 5
+    },
+    {
+      "id": "s140",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 110
+        }
+      ],
+      "layer": "detail",
+      "text": "FIREWOOD SHED 8 ft × 4 ft — open both long sides, slatted gable ends, metal gable roof",
+      "size": 6
+    },
+    {
+      "id": "s141",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 119
+        }
+      ],
+      "layer": "detail",
+      "text": "All pressure-treated; skids + floor frame ground-contact. Sits on skids on flat asphalt (no posts on the asphalt).",
+      "size": 5
+    },
+    {
+      "id": "s142",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 128
+        }
+      ],
+      "layer": "detail",
+      "text": "Eave (top of beam) 78 in · roof 6/12 · eave overhang 12 in · gable overhang 6 in",
+      "size": 5
+    },
+    {
+      "id": "s143",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 137
+        }
+      ],
+      "layer": "detail",
+      "text": "Posts through-bolted to the rim, (2) 1/2 in carriage bolts each; doubled 2×6 beam bolted both faces.",
+      "size": 5
+    },
+    {
+      "id": "s144",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 146
+        }
+      ],
+      "layer": "detail",
+      "text": "Screws: tan torx deck screws. Metal: panel screws with washers into the purlins.",
+      "size": 5
+    },
+    {
+      "id": "s145",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 155
+        }
+      ],
+      "layer": "detail",
+      "text": "Steps: 1 skids+frame · 2 floor · 3 posts, beams, braces · 4 trusses, purlins · 5 roof · 6 end slats · 7 optional",
+      "size": 5
+    },
+    {
+      "id": "s146",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 164
+        }
+      ],
+      "layer": "detail",
+      "text": "OPTIONAL divider + kindling shelf: hide that layer to drop it.",
+      "size": 5
+    },
+    {
+      "id": "s147",
+      "type": "text",
+      "pts": [
+        {
+          "x": -38,
+          "y": 173
+        }
+      ],
+      "layer": "detail",
+      "text": "OPEN: anchoring to the asphalt not drawn yet. Size to be confirmed.",
+      "size": 5
+    }
+  ]
+}
