@@ -426,7 +426,7 @@ NOTES = [
     "Screws: tan torx deck screws. Metal: panel screws with washers into the purlins.",
     "Steps: 1 skids+frame · 2 floor · 3 posts, beams, braces · 4 trusses, purlins · 5 roof · 6 end slats · 7 optional",
     "OPTIONAL divider + kindling shelf: hide that layer to drop it.",
-    "OPEN: anchoring to the asphalt not drawn yet. Size to be confirmed.",
+    "Size to be confirmed before cutting.",
 ]
 
 
